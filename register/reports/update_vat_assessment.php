@@ -1,0 +1,326 @@
+﻿
+<?php include("../model/Model_forms.php"); ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"[]>
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US" xml:lang="en">
+<head>
+
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>VAT ASSESSMENT</title>
+</head>
+<body>
+
+<form name="frm_update_vat_assessment" action="../reports/update_vat_assessment.php" target="_blank" method="post" id="frm_update_vat_assessment">
+
+<?php
+$sql = mysql_query("select * from vat_assessment where va_no='$_POST[cmb_va_no]'");
+while($row = mysql_fetch_assoc($sql))
+{
+
+$code = $row['va_no'];
+$client_code = $row['cust_code'];
+$financial_year  = $row['year'];
+?>
+<?php
+function dateconvert($regis_date) {
+list($day, $month, $year) = preg_split('[-]', $regis_date);//split('[-]', $regis_date);
+$regis_date = "$year-$month-$day";
+$date='';
+if($regis_date=='00-00-0000')
+{
+ $date;
+}
+else{
+return $regis_date;
+}
+}
+?>
+<table align="center" border="1" width="750">
+<tr><td colspan="4"><h2><center> VAT Assessment</center></h2></td></tr>
+
+<input type="text" name="txt_va_no_for_report" id="txt_va_no_for_report" size="10" value="<?php echo $row['va_no']; ?>" style="display:none"/>
+<tr><td colspan="2" align="center"><label><b>VA No.<font color="#FF0000">*</font></b></label><input type="text" name="txt_va_no" id="txt_va_no" size="10"  value="<?php echo $row['va_no']; ?>" onkeyup="validatetxtbox(this.id);"  maxlength ="20"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<b>Date<font color="#FF0000">*</font></b></label><input type="text" name="txt_date" id="txt_date" size="10" value="<?php echo date('d-m-Y'); ?>" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<b>Token No.<font color="#FF0000">*</font></b>
+<select name="cmb_token_no" id="cmb_token_no" style="width:100px" >
+   
+	<?php
+	
+	if ($_POST['txt_origin'] == 'client_token')
+    { echo "<option value='$_POST[token_no]' selected='selected'>$_POST[token_no]</option>";}
+	else if ($_POST['txt_origin'] == 'direct_update_forms')
+	{
+	echo "<option value = '$row[token_no]' selected = 'selected'>$row[token_no]</option>";
+	$sql4 = mysql_query("select * from client_token_tasks where task_id='14'");
+	/*while($r4 = mysql_fetch_assoc($sql4))
+	{
+	  echo "<option value='$r4[token_no]'> $r4[token_no] </option>";
+	}*/
+	}
+	else
+	{echo "<option value = '$row[token_no]' selected = 'selected'>$row[token_no]</option>";}
+	?>
+	</select>
+	
+</td>
+</tr>
+<tr style="display:none"><td> <b>Previous Token And Date</b></td><td>
+
+<table width="100%"><tr><th>Token Number</th><th>Date</th></tr>
+<?php
+$sq_form_token = mysql_query("select * from forms_token where form_id='$row[va_no]'");
+
+
+	while($r_form_token = mysql_fetch_assoc($sq_form_token))
+	{
+	  $sq_date = mysql_query("select date from client_info where token_no='$r_form_token[token_no]'");
+	  while($r_form_token_date = mysql_fetch_assoc($sq_date))
+	  {
+	  echo "<tr><td>".$r_form_token['token_no'];
+	  echo "</td><td>".dateconvert($r_form_token_date['date']);
+	  echo "</td></tr>";
+	  }
+	}
+?>
+</table></td></tr>
+<tr><td><label><b>Name Of The Firm<font color="#FF0000">*</font></b></label></td><td><input type="text" name="txt_name_of_the_firm" id = "txt_name_of_the_firm" size="50" value="<?php echo $row['name_of_the_firm']; ?>" onkeyup="validatetxtbox(this.id);"  maxlength ="50"></td></tr>
+
+<tr><td><b>Financial Year</b></td><td><input type="text" name="txt_financial_year" id="txt_financial_year" value="<?php echo $row['year']; ?>" /></td></tr>
+<tr><td><b>PAN Number</b></td><td><input type="text" name="txt_pan_no" id="txt_pan_no" value="<?php echo $row['pan_number']; ?>" /></td></tr>
+
+<tr><td><label><b>Constitution<font color="#FF0000">*</font></b></label></td><td><input type="radio" name="rd_constitution" id ="rd_constitution" value="Proprietary" <?php if($row['rd_constitution']=='Proprietary')  
+{ ?> checked="checked" <?php } ?>/><b>Proprietary</b><input type="radio" name="rd_constitution" id ="rd_constitution" value="Partnership" <?php if($row['rd_constitution']=='Partnership')  
+{ ?> checked="checked" <?php } ?>/><b>Partnership</b><input type="radio" name="rd_constitution" id ="rd_constitution" value="Private Limited" <?php if($row['rd_constitution']=='Private Limited')  
+{ ?> checked="checked" <?php } ?>/><b>Private Limited</b></td></tr>
+
+<tr><td width="350"><label><b>Name Of Authorized Signatory<font color="#FF0000">*</font></b></label></td><td><input type="text" name="txt_name_of_authorized_signatory" id = "txt_name_of_authorized_signatory" size="50" value="<?php echo $row['name_of_authorized_signatory']; ?>" onkeyup="validatetxtbox(this.id);"  maxlength ="50" /></td></tr>
+
+<tr><td rowspan="4"><b>Address Of Business Place</b><font color="#FF0000">*</font></td><td><input type="text" name="txt_address_of_business_place1" id="txt_address_of_business_place1" size="50" value="<?php echo $row['address_of_business_place1']; ?>" /></td>
+<tr><td><input type="text" name="txt_address_of_business_place2" id="txt_address_of_business_place2" size="50" value="<?php echo $row['address_of_business_place2']; ?>" /></td></tr>
+<tr><td><input type="text" name="txt_address_of_business_place3" id="txt_address_of_business_place3" size="50" value="<?php echo $row['address_of_business_place3']; ?>" /></td></tr>
+<tr><td><input type="text" name="txt_address_of_business_place4" id="txt_address_of_business_place4" size="50" value="<?php echo $row['address_of_business_place4']; ?>" /></td></tr>
+
+<tr><td><b>City</b></td><td><input type="text" name="txt_city" id="txt_city" value="<?php echo $row['city']; ?>" /></td></tr>
+<tr><td><b>State</b></td><td><input type="text" name="txt_state" id="txt_state" value="<?php echo $row['state']; ?>" /></td></tr>
+<tr><td><b>Pin Code</b></td><td><input type="text" name="txt_pincode" id="txt_pincode" value="<?php echo $row['pincode']; ?>" /></td></tr>
+<tr style="display:none;"><td><b>Cust Code</b></td><td><input type="text" name="txt_cust_code" id="txt_cust_code" value="<?php echo $row['cust_code']; ?>"  /></td></tr>
+
+<tr><td width="350"><b>Period</b></td><td><!--F.Y--> <input type="text" name="txt_period1" id="txt_period1" size="10" value="<?php echo dateconvert($row['period1']); ?>" /><b>To</b><input type="text" name="txt_period2" id="txt_period2" size="10" value="<?php echo dateconvert($row['period2']); ?>" /></td></tr>
+
+<tr style="display:none"><td><label><b>Prepare Statement Of Sales: <br />NET,VAT,CST,OTHER CHARGES,GROSS MONTH WISE AND YEARLY </b></label></td><td><input type="radio" name="rd_prepare_statement_sales" id ="rd_prepare_statement_sales" value="recived" <?php if($row['prepare_statement_sales']=='recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_prepare_statement_sales" id ="rd_prepare_statement_sales" value="not recived" <?php if($row['prepare_statement_sales']=='not recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr style="display:none"><td><label><b>Prepare Statement Of Purchases: <br />NET,VAT,CST,OTHER CHARGES,GROSS MONTH WISE AND YEARLY </b></label></td><td><input type="radio" name="rd_prepare_statement_purchases" id ="rd_prepare_statement_purchases" value="recived" <?php if($row['prepare_statement_purchases']=='recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_prepare_statement_purchases" id ="rd_prepare_statement_purchases" value="not recived" <?php if($row['prepare_statement_purchases']=='not recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>Compute VAT & CST </b></label></td><td><input type="radio" name="rd_compute_vat_cst" id ="rd_compute_vat_cst" value="Payable"  <?php if($row['compute_vat_cst']=='Payable')  
+{ ?> checked="checked" <?php } ?>/><b>Payable</b><input type="radio" name="rd_compute_vat_cst" id ="rd_compute_vat_cst" value="Refundable"  <?php if($row['compute_vat_cst']=='Refundable')  
+{ ?> checked="checked" <?php } ?>/><b>Refundable</b><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label><b>Amount </b></label><input type="txt_compute_vat_cst_amount" id="txt_compute_vat_cst_amount" size="25" onkeyup="validatetxtbox(this.id);" value="<?php echo $row['compute_vat_cst_amount']; ?>" /></td></tr>
+
+<tr style="display:none"><td><label><b>Arrange Sales And Purchases Bill Date Wise</b></label></td><td><input type="radio" name="rd_arrange_sales_purchases_bill_datewise" id ="rd_arrange_sales_purchases_bill_datewise" value="yes" <?php if($row['rd_arrange_sales_purchases_bill_datewise']=='yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="radio" name="rd_arrange_sales_purchases_bill_datewise" id ="rd_arrange_sales_purchases_bill_datewise" value="no" <?php if($row['rd_arrange_sales_purchases_bill_datewise']=='no')  
+{ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+
+<tr style="display:none"><td><label><b>Arrange Sales And OMS Purchases Bill Date Wise</b></label></td><td><input type="radio" name="txt_put_flag_tag_oms_purchases_sales" id ="txt_put_flag_tag_oms_purchases_sales" value="Yes" <?php if($row['put_flag_tag_oms_purchases_sales']=='Yes')  
+{ ?> checked="checked" <?php } ?> /><b>Yes</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="txt_put_flag_tag_oms_purchases_sales" id ="txt_put_flag_tag_oms_purchases_sales" value="No" <?php if($row['put_flag_tag_oms_purchases_sales']=='No')  
+{ ?> checked="checked" <?php } ?>  /><b>No</b></td></tr>
+
+
+<tr><td><label><b>Put Flag Or Tags On Asset Purchases And Sales</b></label></td><td><input type="text" name="txt_put_flag_tag_asset_purchases_sales" id ="txt_put_flag_tag_asset_purchases_sales" size="50" value="<?php echo $row['put_flag_tag_asset_purchases_sales']; ?>" onkeyup="validatetxtbox(this.id);" maxlength ="50"></td></tr>
+
+<tr><td><label><b>Estimated Charges</b><br />(Including Out Of Pocket Expense And Govt. Fees)</label></td><td><input type="text" name="txt_estimated_charges" id="txt_estimated_charges" size="50" value="<?php echo $row['estimated_charges']; ?>"></td></tr>
+
+<tr><td><label><b>Are There Any Extra Ordinary Activities <br />Other Than Regular Business Activity</b></label></td><td><input type="radio" name="rd_are_there_any_extra_ordinary_acti" id ="rd_are_there_any_extra_ordinary_acti" value="yes" onclick="display_text(this.id)" <?php if($row['rd_are_there_any_extra_ordinary_acti']=='yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="radio" name="rd_are_there_any_extra_ordinary_acti" id ="rd_are_there_any_extra_ordinary_acti" value="no" onclick="display_text(this.id)" <?php if($row['rd_are_there_any_extra_ordinary_acti']=='no')  
+{ ?> checked="checked" <?php } ?>/><b>No</b> <input type="text" name="txt_are_there_any_extra_ordinary_acti_text" id="txt_are_there_any_extra_ordinary_acti_text" size="20"  value="<?php echo $row['are_there_any_extra_ordinary_acti_text']; ?>" /></td></tr>
+
+
+
+<tr><td><label><b>Is There Any Asset Sales, Whether VAT Is Paid On It</b></label></td><td><input type="radio" name="rd_is_there_any_asset_sales" id ="rd_is_there_any_asset_sales" value="yes" onclick="display_text(this.id)" <?php if($row['rd_is_there_any_asset_sales']=='yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="radio" name="rd_is_there_any_asset_sales" id ="rd_is_there_any_asset_sales" value="no" onclick="display_text(this.id)" <?php if($row['rd_is_there_any_asset_sales']=='no')  
+{ ?> checked="checked" <?php } ?>/><b>No</b> <input type="text" name="txt_is_there_any_asset_sales_text" id="txt_is_there_any_asset_sales_text" size="20"  value="<?php echo $row['is_there_any_asset_sales_text']; ?>"/></td></tr>
+
+<tr><td><label><b>Whether Any Deposit Of Rs. 25000/- <br />Was Paid While Taking Registration</b></label></td><td><input type="radio" name="rd_whether_any_deposit" id ="rd_whether_any_deposit" value="yes" <?php if($row['rd_whether_any_deposit']=='yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="radio" name="rd_whether_any_deposit" id ="rd_whether_any_deposit" value="no" <?php if($row['rd_whether_any_deposit']=='no')  
+{ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+
+<tr><td><b>Challan of Rs. 25000</b></td><td><input type="radio" name="rdb_challan_of_rs_2500" id="rdb_challan_of_rs_2500" value="Recived" <?php if($row['challan_of_rs_2500']=='Recived')  
+{ ?> checked="checked" <?php } ?> /><b>Received</b><input type="radio" name="rdb_challan_of_rs_2500" id="rdb_challan_of_rs_2500" value="Not Recived" <?php if($row['challan_of_rs_2500']=='Not Recived')  
+{ ?> checked="checked" <?php } ?> /><b>Not Received</b></td></tr>
+
+
+<tr><td><label><b>Letter of Authority In Form 709</b></label></td><td><input type="radio" name="rd_letter_authority_form709" id ="rd_letter_authority_form709" value="recived" <?php if($row['rd_letter_authority_form709']=='recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_letter_authority_form709" id ="rd_letter_authority_form709" value="not recived" <?php if($row['rd_letter_authority_form709']=='not recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>Profession Tax Paid Challan </b></label></td><td><input type="radio" name="rd_profession_tax_paid_challan" id ="rd_profession_tax_paid_challan" value="recived" <?php if($row['rd_profession_tax_paid_challan']=='recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_profession_tax_paid_challan" id ="rd_profession_tax_paid_challan" value="not recived" <?php if($row['rd_profession_tax_paid_challan']=='not recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>Copy Of Balance Sheet & Profit & Loss Account</b></label></td><td><input type="radio" name="rd_copy_balace_sheet" id ="rd_copy_balace_sheet" value="recived" <?php if($row['rd_copy_balace_sheet']=='recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_copy_balace_sheet" id ="rd_copy_balace_sheet" value="not recived" <?php if($row['rd_copy_balace_sheet']=='not recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+
+
+
+<tr><td><label><b>C Form</b></label></td><td><input type="radio" name="rd_c_form" id ="rd_c_form" value="Recived" <?php if($row['c_form']=='Recived')  
+{ ?> checked="checked" <?php } ?> /><b>Received</b><input type="radio" name="rd_c_form" id ="rd_c_form" value="Not Recived" <?php if($row['c_form']=='Not Recived')  
+{ ?> checked="checked" <?php } ?> /><b>Not Received</b><input type="radio" name="rd_c_form" id ="rd_c_form" value="NA" <?php if($row['c_form']=='NA')  
+{ ?> checked="checked" <?php } ?> /><b>NA</b></td></tr>
+
+<tr><td><label><b>Form H</b></label></td><td><input type="radio" name="rd_h_form" id ="rd_h_form" value="Recived" <?php if($row['h_form']=='Recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_h_form" id ="rd_h_form" value="Not Recived" <?php if($row['h_form']=='Not Recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_h_form" id ="rd_h_form" value="NA" <?php if($row['h_form']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+<tr><td><label><b>Export Sales Bills</b></label></td><td><input type="radio" name="rd_export_sales_bils" id ="rd_export_sales_bils" value="Recived" <?php if($row['export_sales_bils']=='Recived')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_export_sales_bils" id ="rd_export_sales_bils" value="Not Recived" <?php if($row['export_sales_bils']=='Not Recived')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_export_sales_bils" id ="rd_export_sales_bils" value="NA" <?php if($row['export_sales_bils']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+<tr><td><label><b>Is Vat Audit Applicable</b></label></td><td><input type="radio" name="rd_vat_applicable" id ="rd_vat_applicable" value="Yes" <?php if($row['vat_applicable']=='Yes')  
+{ ?> checked="checked" <?php } ?> onclick="display_text(this.id)"/><b>Yes</b><input type="radio" name="rd_vat_applicable" id ="rd_vat_applicable"  value="No" onclick="display_text(this.id)" <?php if($row['vat_applicable']=='No')  
+{ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+<!--</table>
+<table width="750" id="audit_applicable">-->
+<tr><td width="350"><label><b>Vat Audit Report Submitted Ack Duly Stamped and Signed by Respective STO</b></label></td><td width="360"><input type="radio" name="rd_vat_audit_report_submidtted" id ="rd_vat_audit_report_submidtted" value="Received" <?php if($row['vat_audit_report_submidtted']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_vat_audit_report_submidtted" id ="rd_vat_audit_report_submidtted" value="Not Received" <?php if($row['vat_audit_report_submidtted']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>Signed Vat Audit Report</b></label></td><td><input type="radio" name="rd_signed_vat_audit_report" id ="rd_signed_vat_audit_report" value="Received" <?php if($row['signed_vat_audit_report']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_signed_vat_audit_report" id ="rd_signed_vat_audit_report" value="Not Received" <?php if($row['signed_vat_audit_report']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+
+<tr><td width="350"><label><b>Is VAT / CST / Both Returns to be Revised</b></label></td><td><input type="radio" name="rd_vat_cst_returns_revised" id ="rd_vat_cst_returns_revised" value="Yes" <?php if($row['vat_cst_returns_revised']=='Yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_vat_cst_returns_revised" id ="rd_vat_cst_returns_revised" value="No" <?php if($row['vat_cst_returns_revised']=='No')  
+{ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+
+
+
+<tr><td><label><b>Is J1 / J2 / Both to be Revised</b></label></td><td><input type="radio" name="rd_j1_j2_returns_revised" id ="rd_j1_j2_returns_revised" value="Yes" <?php if($row['j1_j2_returns_revised']=='Yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_j1_j2_returns_revised" id ="rd_j1_j2_returns_revised" value="No" <?php if($row['j1_j2_returns_revised']=='No')  
+{ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+
+<tr><td><label><b>VAT Challans Including TDS Certificates</b></label></td><td><input type="radio" name="rd_vat_challans_include_tds_certificates" id ="rd_vat_challans_include_tds_certificates" value="Received" <?php if($row['vat_challans_include_tds_certificates']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_vat_challans_include_tds_certificates" id ="rd_vat_challans_include_tds_certificates" value="Not Received" <?php if($row['vat_challans_include_tds_certificates']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_vat_challans_include_tds_certificates" id ="rd_vat_challans_include_tds_certificates" value="NA" <?php if($row['vat_challans_include_tds_certificates']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+
+<tr><td><label><b>Purchase Orders</b></label></td><td><input type="radio" name="rd_purchase_order" id ="rd_purchase_order" value="Received" <?php if($row['purchase_order']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_purchase_order" id ="rd_purchase_order" value="Not Received"/><b>Not Received</b><input type="radio" name="rd_purchase_order" id ="rd_purchase_order" value="NA" <?php if($row['purchase_order']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+
+<tr><td><label><b>Cancelled Cheque</b></label></td><td><input type="radio" name="rd_cancelled_cheque" id ="rd_cancelled_cheque" value="Received" <?php if($row['cancelled_cheque']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_cancelled_cheque" id ="rd_cancelled_cheque" value="Not Received" <?php if($row['cancelled_cheque']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_cancelled_cheque" id ="rd_cancelled_cheque" value="NA" <?php if($row['cancelled_cheque']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+
+<tr><td><label><b>Suppliers Ledger Account Duly Signed & Stamped by Supplier</b></label></td><td><input type="radio" name="rd_suppliers_ledger_account" id ="rd_suppliers_ledger_account" value="Received" <?php if($row['suppliers_ledger_account']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_suppliers_ledger_account" id ="rd_suppliers_ledger_account" value="Not Received" <?php if($row['suppliers_ledger_account']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_suppliers_ledger_account" id ="rd_suppliers_ledger_account" value="NA" <?php if($row['suppliers_ledger_account']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+<tr><td><label><b>Is Payment Pending from Client</b></label></td><td><input type="radio" name="rd_payment_pending_from_client" id ="rd_payment_pending_from_client" value="Yes" <?php if($row['payment_pending_from_client']=='Yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_payment_pending_from_client" id ="rd_payment_pending_from_client" value="No" <?php if($row['payment_pending_from_client']=='No')  
+{ ?> checked="checked" <?php } ?>/><b>No</b>&nbsp;<b>Balance Amount</b><input type="text" name="txt_balance_amount" id="txt_balance_amount" value="<?php echo $row['balance_amount'] ?>" /></b></td></tr>
+
+<tr><td><label><b>Labor Bills (Sub Head)</b></label></td><td><input type="radio" name="rd_labour_bills" id ="rd_labour_bills" value="Received" <?php if($row['labour_bills']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_labour_bills" id ="rd_labour_bills" value="Not Received" <?php if($row['labour_bills']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_labour_bills" id ="rd_labour_bills" value="NA" <?php if($row['labour_bills']=='NA')  
+{ ?> checked="checked" <?php } ?> /><b>NA</b></td></tr>
+
+
+<tr><td><label><b>Are there Scrap Sale</b></label></td><td><input type="radio" name="rd_scrap_sale" id ="rd_scrap_sale" value="Yes"  onclick="display_text(this.id)" <?php if($row['scrap_sale']=='Yes')  
+{ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_scrap_sale" id ="rd_scrap_sale" value="No" <?php if($row['scrap_sale']=='No')  
+{ ?> checked="checked" <?php } ?> onclick="display_text(this.id)"/><b>No</b>&nbsp;<b>Amount<input type="text" name="txt_scrap_amount" id="txt_scrap_amount" value="<?php echo $row['scrap_amount'] ?>"  /></b></td></tr>
+<!--</table>
+
+<table width="750" id="scrap_sale" border="1">
+-->
+<tr><td width="350"><label><b>Scrap Sale Bills</b></label></td><td width="360"><input type="radio" name="rd_scrap_sale_bill" id ="rd_scrap_sale_bill" value="Received" <?php if($row['scrap_sale_bill']=='Received')  
+{ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_scrap_sale_bill" id ="rd_scrap_sale_bill" value="Not Received" <?php if($row['scrap_sale_bill']=='Not Received')  
+{ ?> checked="checked" <?php } ?>/><b>Not Received</b><input type="radio" name="rd_scrap_sale_bill" id ="rd_scrap_sale_bill" value="NA" <?php if($row['scrap_sale_bill']=='NA')  
+{ ?> checked="checked" <?php } ?>/><b>NA</b></td></tr>
+
+
+<tr><td><label><b>Is there TDS on Scrap Sales</b></label></td><td><input type="radio" name="rd_tds_on_scrap_sale" id ="rd_tds_on_scrap_sale" value="Yes" <?php if($row['tds_on_scrap_sale']=='Yes')  
+{ ?> checked="checked" <?php } ?> /><b>Received</b><input type="radio" name="rd_tds_on_scrap_sale" id ="rd_tds_on_scrap_sale" value="No" <?php if($row['tds_on_scrap_sale']=='No')  
+{ ?> checked="checked" <?php } ?>/><b>No</b>&nbsp;<b>Amount<input type="text" name="txt_tds_scrap_amount" id="txt_tds_scrap_amount" value="<?php echo $row['tds_scrap_amount'] ?>" /></b></td></tr>
+
+<tr><td width="350"><label><b>Any Other Information</b></label></td><td>
+<textarea name="txt_any_other_information" id="txt_any_other_information"  onkeyup="validatetxtbox(this.id);" rows="2" cols="38"><?php echo $row['any_other_information']; ?></textarea>
+</td></tr>
+
+<tr><td><label><b>Bill Number </b></label><input type="text" name="txt_bill_no" id="txt_bill_no" size="20" value="<?php echo $row['bill_no']; ?>" onkeyup="validatetxtbox(this.id);"  maxlength ="11"></td><td><b>Date</b><input type="text" name="txt_bill_date" id="txt_bill_date" size="25" value="<?php echo dateconvert($row['bill_date']); ?>" /></td></tr>
+
+<tr><td><label><b>Amount</b></label></td><td><input type="text" name="txt_amount" id="txt_amount" size="50" value="<?php echo $row['amount']; ?>" onkeyup="validatetxtbox(this.id);"  maxlength ="50"></td></tr>
+
+<tr style="display:none"><td><label><b>Prepared By</b></label></td>
+<td><select name="txt_prepared_by" id="txt_prepared_by">
+<option value=''>Select</option>
+<?php
+$sq42 ="select emp_name from emp where emp_no='$row[prepared_by]'";
+$result2=mysql_query($sq42);
+$row42=mysql_fetch_array($result2);
+echo "<option value = '$row[prepared_by]' selected = 'selected'>$row42[emp_name]</option>";
+$sq41 = "select * from emp";
+$result1 = mysql_query($sq41);
+while($row1 = mysql_fetch_array($result1)) 
+{
+echo "<option value='$row1[emp_no]'>$row1[emp_name]</option>";
+}
+?>
+</select></td></tr>
+
+
+<tr style="display:none"><td><label><b>Work Done By</b></label></td>
+<td><select name="txt_work_done_by" id="txt_work_done_by">
+<option value=''>Select</option>
+<?php
+$sq42 ="select emp_name from emp where emp_no='$row[work_done_by]'";
+$result2=mysql_query($sq42);
+$row42=mysql_fetch_array($result2);
+echo "<option value = '$row[work_done_by]' selected = 'selected'>$row42[emp_name]</option>";
+
+$sq4 = "select * from emp";
+$result = mysql_query($sq4);
+while($row_work = mysql_fetch_array($result)) 
+{
+echo "<option value='$row_work[emp_no]'>$row_work[emp_name]</option>";
+}
+
+?>
+</select></td></tr>
+
+<!--<tr><td colspan="2">
+<center><input type="button" name="btn_update_vat_assessment" id="btn_update_vat_assessment" value="Update" onclick="update_vat_assessment();button_enable();"   /></center>
+</td></tr>
+
+</table> -->
+
+</table>
+
+
+<?php
+}
+?>
+
+
+<div id="error"></div>
+<script type="text/javascript" src="../js/ajax.js"></script> 
+<script type="text/javascript" src="../js/jquery-1.4.js"></script>
+<!--<script type="text/javascript" src="../js/jquery.js"></script> -->
+
+</form>
+</body>
+</html>
+

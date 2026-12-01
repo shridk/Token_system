@@ -1,0 +1,40 @@
+
+*********************add dateconversion*************
+
+copy : Token_system 1 feb 2013__uploaded_date_avi
+
+7. complete_work_reg.php------------------------done.
+   update_complete_work_register.php------------done.
+
+8. create_courier.php---------------------------done.
+   courier_details_update.php
+   
+   model: 6 function :
+          1.accept_courier();
+          2.approve_courier();
+          3.deliver_courier();
+          4.authorize_courier();
+          5.return_courier();
+          6.dispatch_courier();
+
+9. Courier_dashboard.php-----------------------done.
+    changes in dashboard:
+    1.showcourierdashboard.php
+    2.showcourierstatusdashboard.php
+    3.showdeptdashbaord.php
+
+10. add_emp.php--------------------------------done.
+    update_emp.php-----------------------------done.
+
+11. file_stock_dashboard.php--------------------done.
+     
+
+12. gift_deed_dashboard.php---------------------done.
+    showgiftdeeddashboard.php-------------------done.
+
+13. inward_record.php---------------------------done.
+    update_inward_record.php--------------------done.
+
+14. outward_record.php--------------------------done.
+
+15. also in memo create, update.

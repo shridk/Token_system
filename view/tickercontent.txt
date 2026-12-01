@@ -1,0 +1,21 @@
+<!--Wrap each ticker cotent inside <div class="message"> tag -->
+
+<div>
+
+<div class="message">
+<br />Comprehensive JavaScript tutorials and over 400+ free scripts!
+</div>
+
+<div class="message">
+<br />Web coding and development forums.
+</div>
+
+<div class="message">
+<br />Categorized CSS gallery and examples.
+</div>
+
+<div class="message">
+<br />This is a no-nonsense, easy to follow DOM reference for JavaScript.
+</div>
+
+</div>

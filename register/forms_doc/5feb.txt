@@ -1,0 +1,17 @@
+**********Token_system 4 feb__ uploaded**********
+
+change date format
+
+also change search...
+
+1. updatecustomer.php --------------done.
+
+2. complete_work_reg.php------------done.
+
+3. outward_record_select.php--------done.
+
+
+up to
+
+
+show memo

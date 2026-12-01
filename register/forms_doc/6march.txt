@@ -1,0 +1,124 @@
+
+
+1. scheduler update client work type problem.
+
+2.change task table effect in other 
+
+3. forms changes . add table and give 
+
+
+-temprary changes
+
+-- find_client() year hardcode.
+
+-- 
+
+
+***********************************upload*********************upto 12.45pm*********
+
+1. forms changes.done.
+
+VAT CST address change
+VAT cst cancellation 
+profession tax reg 
+p tax 
+
+2. update client problem--done.
+   
+   -ajax.---------done.2 function
+   -model.--------done 2 function
+   -controller----2 coantroller
+
+
+
+3. update client report------by gauri
+
+
+4. cancel task --done
+
+   ajax--done
+   model--done.
+   controller-done.
+
+
+
+5. dept related form
+
+6. scheduler --done.
+
+model - execute_schedule();
+         assign_schedule_task();
+
+
+**************************
+
+
+validation in task.
+
+
+1. magnitary field
+
+-in view
+
+-in ajax 
+
+-in model
+
+
+2. create task on update form
+
+
+  
+UPDATE  `client_token_appdb`.`task` SET  `dept_no` =  'D7' WHERE  `task`.`task_id` =16 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`task` SET  `dept_no` =  'D7' WHERE  `task`.`task_id` =17 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`task` SET  `dept_no` =  'D7' WHERE  `task`.`task_id` =18 LIMIT 1 ;
+
+
+INSERT INTO  `client_token_appdb`.`dept` (
+`dept_no` ,
+`dept_name` ,
+`hod`
+)
+VALUES (
+'D10',  'ROC',  ''
+);
+
+
+
+dept changes-------------done. final.
+
+
+outstanding
+
+1. give an facility in update client token to create form 
+
+**updated by and date
+
+2. 
+
+
+
+1. dept changes add EXCISE,ROC
+
+2. tasks table.
+
+3. task_master.php
+
+4. update_task_master.php
+
+5. ajx validation
+
+6. model 
+
+7. find_clinet.php
+
+
+
+
+
+
+
+
+

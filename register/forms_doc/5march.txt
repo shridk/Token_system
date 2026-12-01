@@ -1,0 +1,58 @@
+
+
+work-
+
+1. forms
+
+VAT CST address change  ADD/UPDATE---------------------------DONE.
+
+VAT cst cancellation    ADD/UPDATE-----------------------------DONE
+
+profession tax reg ------------------------------DONE.
+
+p tax assesment-----------------------------------DONE.
+
+
+2. DEPT ID AND ASSIGN EMP TO DEPT -----------------dept id done.
+
+3. TASK ASSIGN TEMPLATE TO FROM
+
+4. TESTING POINTS---------------------------------done.
+
+
+
+TASK WHERE TO USED OTHER THAN FORMS , BEFORE FORMS????????
+
+
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D7' WHERE  `tasks`.`task_id` =16 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D7' WHERE  `tasks`.`task_id` =17 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D7' WHERE  `tasks`.`task_id` =18 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =19 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =20 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =21 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =22 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =23 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =26 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =27 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =28 LIMIT 1 ;
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D17' WHERE  `tasks`.`task_id` =29 LIMIT 1 ;
+
+
+UPDATE  `client_token_appdb`.`tasks` SET  `dept_no` =  'D2' WHERE  `dept_no` =  'D9';
+
+13 rows affected
+
+
+

@@ -1,0 +1,23 @@
+
+***************testing of dateconversion********************
+ 
+
+copy : Token_system 1 feb 2013__uploaded_date_avi
+
+
+**********************testing of memo dashboard task******
+
+1. after reject ,disable the complete button 
+
+2.after approved , write in reject text box then again reject button enable ..
+
+3.after see, task done, complete , approve , authorized dissable that button
+
+4. remark should be magnitary ...
+
+
+*************************testing of in-time ,out-time************
+
+it's doing in ajinkya pc
+
+-pm to am it should be greater than in time but oppsite it's work

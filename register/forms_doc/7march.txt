@@ -1,0 +1,44 @@
+to upload
+
+44
+
+1. db dept changes add EXCISE,ROC
+
+2. tasks table.
+
+3. task_master.php-------------agian change by ajinkya
+
+4. update_task_master.php
+
+5. ajx validation
+
+6. model 
+
+7. find_clinet.php condition change
+
+8. controller -> view
+
+9. add_courier_inward-- dateconvert
+
+10.  
+
+
+
+work-
+1. give an facility in update client token to create form 
+
+2. mearging waiting by mam
+
+
+
+10.15-11.17 gauri mearg
+
+11.17 - 11.53 ajinkya changes
+
+
+12.30-1.30----------lanch break.
+
+1.30-2.00---------------prashant merging
+
+
+

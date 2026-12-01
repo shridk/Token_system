@@ -1,0 +1,32 @@
+***************Token_system 4 feb__ uploaded_date_search_final_6feb***********
+
+reject remark:
+
+
+ALTER TABLE `courier_details` ADD `rejected_remarks` TEXT NOT NULL AFTER `out_time` 
+
+ALTER TABLE `courier_details` ADD `assigned_to` TEXT NOT NULL AFTER `out_time` 
+
+
+
+
+recieves by ---------------emp
+recieves date
+recieves remark
+
+assigned to
+
+acknowledge by
+acknowledge date
+acknowledge remark
+
+***********Create Courier Inward ***********
+
+
+createcourierinward.php
+
+courier_inward_select_update.php
+
+updatecourierinward.php
+
+

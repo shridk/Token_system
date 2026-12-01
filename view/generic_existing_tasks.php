@@ -1,0 +1,47 @@
+
+<?php
+include("generic_create_task.php");
+function generic_existing_tasks($table_name,$primary_field,$inpute_type,$inpute_type_id,$cust_code,$year,$task_id_from_task)
+{
+		
+	$sq_task = mysql_query("select * from task_master where cust_code='$cust_code' and year='$year' and task_status!='Cancelled' and task_status!='Deleted' and task_id_from_tasks='$task_id_from_task'");
+ 
+	 
+	$count_sq_task = mysql_num_rows($sq_task);
+	if($count_sq_task>0)
+	{
+		echo '<table width = "100%">'; 
+		echo '<tr><th>Task ID</th><th>Created Date</th><th>Created By</th><th>Assigned to</th><th>Input Type<th>Update</th></tr>';
+		while($row_task_data = mysql_fetch_assoc($sq_task))
+		{
+		$sq_created_by = mysql_query("select emp_name from emp where emp_no='$row_task_data[created_by]'");
+		$row_created_by = mysql_fetch_assoc($sq_created_by);
+        $created_by = $row_created_by['emp_name'];
+		
+		$sq_assigned_to = mysql_query("select emp_name from emp where emp_no='$row_task_data[assigned_to]'");
+		$row_assigned_to = mysql_fetch_assoc($sq_assigned_to);
+        $assigned_to = $row_assigned_to['emp_name'];
+		
+				  
+		echo '<tr>';
+			echo '<td>'.$row_task_data['task_id'].'</td><td>'.$row_task_data['created_date'].'</td><td>'.$created_by.'</td><td>'.$assigned_to.'</td><td>'.$row_task_data['input_type'].'</td><td>'.'<form name="frm_update_task" id="frm_update_task" action="../view/update_task_master.php" method="post">'.'<input type="text" id="cmb_task_id" name="cmb_task_id" value="'.$row_task_data['task_id'].'" style="display:none" />'.'<input type="submit" name="btn_task_id" id="btn_task_id" value="Update Task" /></form>'.'</td>';
+		echo '</tr>';
+		}
+	 	echo '</table>';
+		
+        echo '<table width = "100%">'; 
+		echo '<tr><td>';
+		echo '<center>';generic_create_task($table_name,$primary_field,$inpute_type,$inpute_type_id,$cust_code,$year,$task_id_from_task); echo '</center>';
+		echo '</td></tr>';
+		echo '</table>';
+
+		
+		
+	}
+	else 
+    {
+	
+		echo '<center>';generic_create_task($table_name,$primary_field,$inpute_type,$inpute_type_id,$cust_code,$year,$task_id_from_task); echo '</center>';}
+}
+
+?>

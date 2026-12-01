@@ -1,0 +1,3107 @@
+// JavaScript Document
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addclient').click(function(){
+			
+			addclient();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updateclient').click(function(){
+			
+			updateclient();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_change_password').click(function(){								
+			changepassword();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addcustomer').click(function(){
+	addcustomer();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updatecustomer').click(function(){
+	
+	updatecustomer();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addcompleteworkreg').click(function(){
+	
+	addcompleteworkreg();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updatecompleteworkreg').click(function(){
+	
+	updatecompleteworkreg();			   
+});
+
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addnewworkreg').click(function(){
+	
+	addnewworkreg();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updatenewworkreg').click(function(){
+	
+	updatenewworkreg();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_adddept').click(function(){
+	
+	adddept();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updatedept').click(function(){
+
+	updatedept();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addemp').click(function(){
+
+	addemp();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updateemp').click(function(){
+
+	updateemp();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addgroup').click(function(){
+
+	addgroup();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updategroup').click(function(){
+
+	updategroup();			   
+});
+
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addcust').click(function(){
+
+	addcust();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_tasks').click(function(){
+	addtasks();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addcusttasks').click(function(){
+	addcusttasks();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updatecusttasks').click(function(){
+	updatecusttasks();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updateclienttasks').click(function(){
+	updateclienttasks();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_service_tax_reg').click(function(){
+	servicetaxregister();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_service_tax_reg').click(function(){
+	updateservicetaxregister();			   
+});
+
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_user').click(function(){
+	add_user();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_inward_record').click(function(){
+	add_inward_record();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_inward_record').click(function(){
+	update_inward_record();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_post_to_stock').click(function(){
+	post_to_stock();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_outward_record').click(function(){
+	add_outward_record();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_outward_record').click(function(){
+	update_outward_record();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_post_to_stock_outward').click(function(){
+	post_to_stock_outward();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_roles').click(function(){
+			addroles();
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_roles').click(function(){
+			updateroles();
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_existing_stock_entry').click(function(){
+	add_existing_stock();			   
+});
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_add_gift_deed').click(function(){
+			add_gift_deed();
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_gift_deed').click(function(){
+			update_gift_deed();
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_addinfo').click(function(){
+											
+			addinfo();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_updateinfo').click(function(){
+											
+			updateinfo();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_update_user').click(function(){
+			update_user();			   
+});
+
+
+function addtasks(){
+
+	   var dept_no = $("#txt_dept_no").val();
+	   var taskname = new Array();
+	   var taskdesc = new Array();
+	 
+	    var table = document.getElementById('dataTable');
+        var rowCount = table.rows.length;
+				
+				for(var i=0; i<rowCount; i++) {
+                var row = table.rows[i];
+				
+                var txtBox1 = row.cells[1].childNodes[0].value;
+				var txtBox2 = row.cells[2].childNodes[0].value;
+								  
+				 taskname.push(txtBox1);
+				 taskdesc.push(txtBox2);				 
+				}
+
+	  
+$.post('../controller/addtasks.php', {dept_no:dept_no, 'taskname[]':taskname, 'taskdesc[]':taskdesc}, function(data){
+				$('#error').text(data);
+});
+}
+
+function addcusttasks(){
+
+	   var taskid = new Array();
+	   var cust_code = $("#txt_customer_code").val();
+	   
+			 
+	    var table = document.getElementById('dataTbl');
+        var rowCount = table.rows.length;
+
+				for(var i=0; i<=rowCount; i++) {
+
+				 var chk = document.getElementById("chk_task"+i).checked;
+
+				 if(document.getElementById("chk_task"+i).checked == true)
+				 {	
+				 	var task_id = $("#chk_task"+i).val();	
+				 	taskid.push(task_id);
+
+				 }
+				}
+	if(task_id == '')
+	{
+ 		 alert("Please select at least one Task");
+		return false;
+	}
+
+$.post('../controller/addcusttasks.php', {cust_code:cust_code, 'taskid[]':taskid}, function(data){
+				$('#error1').text(data);
+});
+}
+
+
+function updatecusttasks(){
+
+	   var taskid = new Array();
+	   var cust_code = $("#txt_customer_code").val();
+	   
+			 
+	    var table = document.getElementById('dataTbl');
+        var rowCount = table.rows.length;
+
+				for(var i=0; i<=rowCount; i++) {
+
+				 var chk = document.getElementById("chk_task"+i).checked;
+
+				 if(document.getElementById("chk_task"+i).checked == true)
+				 {	
+				 	var task_id = $("#chk_task"+i).val();	
+				 	taskid.push(task_id);
+
+				 }
+				}
+	if(task_id == '')
+	{
+ 		 alert("Please select at least one Task");
+		return false;
+	}
+
+$.post('../controller/updatecusttasks.php', {cust_code:cust_code, 'taskid[]':taskid}, function(data){
+				$('#error1').text(data);
+});
+}
+
+
+function updateclienttasks(){
+
+	   var taskid = new Array();
+	   var token_no = $("#txt_token_no").val();
+	   
+
+	    var table = document.getElementById('dataTbl');
+        var rowCount = table.rows.length;
+
+				for(var i=0; i<rowCount; i++) {
+
+				 var chk = document.getElementById("chk_task"+i).checked;
+
+				 if(document.getElementById("chk_task"+i).checked == true)
+				 {	
+				 	var task_id = $("#chk_task"+i).val();	
+				 	taskid.push(task_id);
+				 }
+				
+				}
+
+if(taskid == '')
+	{
+ 		 alert("Please select at least one Task");
+		return false;
+	}
+	
+$.post('../controller/updateclienttasks.php', {token_no:token_no, 'taskid[]':taskid}, function(data){
+				$('#error1').text(data);
+});
+}
+
+
+//Insert Client
+function addclient(){
+
+       var token_no = $("#txt_token_no").val();
+	   var date = $("#txt_date").val();
+	   var client_name = $("#txt_client_name").val();
+	   var visitors_name = $("#txt_visitors_name").val();
+	   var company = $("#txt_company").val();
+	   var contact_no = $("#txt_contact_no").val();
+	   var intime = $("#txt_intime").val();
+	   var outtime = $("#txt_outtime").val();
+	   var email = $("#txt_email").val();
+	   var client_reply = $("#txt_client_reply").val();
+	   var category= $("#txt_category").val();
+	   var status= $("#txt_status").val();
+	   var department= $("#txt_dept").val();
+	   var visitor_remark= $("#txt_visitor_remark").val();
+	   var type_of_ct= $("#txt_type_ct").val();
+	   var office_remark= $("#txt_office_remark").val();
+	   var attended_by = $("#txt_attended_by").val();
+	   var mobile_no = $("#txt_mob_no").val();
+	  
+	 // regular expression to match required time format 
+
+
+ re = /^\s*([01]?\d|2[0-3]):?([0-5]\d)\s*([ap]m)$/;
+ 
+ 
+ if(!customer_info.txt_intime.value.match(re)) 
+ { 
+ 		alert("Invalid In time format: " + customer_info.txt_intime.value); 
+ 		customer_info.txt_intime.focus(); 
+ 		return false; 
+ }
+  
+  
+  if(outtime != '')
+  {
+	  
+	  if(!customer_info.txt_outtime.value.match(re)) 
+		 { 
+ 		alert("Invalid Out time format: " + customer_info.txt_outtime.value); 
+ 		customer_info.txt_outtime.focus(); 
+ 		return false; 
+ 		}
+	    
+  }
+	    
+		if(document.getElementById("chk_tan_reg").checked==true)
+		{
+		
+		var tan_reg = document.customer_info.chk_tan_reg.value;	
+	
+		}
+		else
+		{
+			var tan_reg=''; 
+		}
+		if(document.getElementById("chk_pan_reg").checked==true)
+		{
+			var pan_reg = document.customer_info.chk_pan_reg.value;	
+		}
+		else
+		{
+			var pan_reg ='';
+		}
+	  
+	  if(document.getElementById("chk_shopact_reg").checked==true)
+		{
+			var shopact_reg = document.customer_info.chk_shopact_reg.value;	
+		}
+		else
+		{
+			var shopact_reg ='';
+		}
+		
+		
+		if(document.getElementById("chk_shopact_renewal").checked==true)
+		{
+			var shopact_renewal = document.customer_info.chk_shopact_renewal.value;	
+		}
+		else
+		{
+		var shopact_renewal ='';	
+		}
+		
+		
+		if(document.getElementById("chk_shopact_cancel").checked==true)
+		{
+			var shopact_cancellation = document.customer_info.chk_shopact_cancel.value;	
+		}
+		else
+		{
+			var shopact_cancellation='';
+		}
+		
+		if(document.getElementById("chk_income_tax_return").checked==true)
+		{
+			var income_tax_return = document.customer_info.chk_income_tax_return.value;	
+		}
+		else
+		{
+			var income_tax_return ='';
+		}
+		if(document.getElementById("chk_vat_reg").checked==true)
+		{
+			var vat_reg = document.customer_info.chk_vat_reg.value;	
+		}
+		else
+		{
+			var vat_reg ='';
+		}
+		
+		
+$.post('../controller/addclient.php', {token_no:token_no, date:date, client_name:client_name, visitors_name:visitors_name, company:company, contact_no:contact_no, intime:intime, outtime:outtime, email:email, client_reply:client_reply,status:status,department:department,visitor_remark:visitor_remark,office_remark:office_remark,attended_by:attended_by,tan_reg:tan_reg,pan_reg:pan_reg,shopact_reg:shopact_reg,shopact_renewal:shopact_renewal,shopact_cancellation:shopact_cancellation,income_tax_return:income_tax_return,vat_reg:vat_reg, type_of_ct:type_of_ct,mobile_no:mobile_no}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Insert Client
+function updateclient(){
+
+       var token_no = $("#txt_token_no").val();
+	   var date = $("#txt_date").val();
+	   var client_name = $("#txt_client_name").val();
+	   var visitors_name = $("#txt_visitors_name").val();
+	   var company = $("#txt_company").val();
+	   var contact_no = $("#txt_contact_no").val();
+	   var intime = $("#txt_intime").val();
+	   var outtime = $("#txt_outtime").val();
+	   var email = $("#txt_email").val();
+	   var client_reply = $("#txt_client_reply").val();
+	   var category= $("#txt_category").val();
+	   var status= $("#txt_status").val();
+	   var department= $("#txt_dept").val();
+	   var visitor_remark= $("#txt_visitor_remark").val();
+	   var type_of_ct= $("#txt_type_ct").val();
+	   var office_remark= $("#txt_office_remark").val();
+	   var attended_by = $("#txt_attended_by").val();
+	   var prepared_by = $("#txt_prepared_by").val();
+	   var mobile = $("#txt_mob").val();
+	   var assigned_to = $("#txt_assigned_to").val();
+
+
+// regular expression to match required time format 
+
+ re = /^\s*([01]?\d|2[0-3]):?([0-5]\d)\s*([ap]m)$/;
+ 
+ 
+ if(!customer_info.txt_intime.value.match(re)) 
+ { 
+ 		alert("Invalid In time format: " + customer_info.txt_intime.value); 
+ 		customer_info.txt_intime.focus(); 
+ 		return false; 
+ }
+  
+  
+  if(outtime != '')
+  {
+	  
+	  if(!customer_info.txt_outtime.value.match(re)) 
+		 { 
+ 		alert("Invalid Out time format: " + customer_info.txt_outtime.value); 
+ 		customer_info.txt_outtime.focus(); 
+ 		return false; 
+ 		}
+	    
+  }
+	   
+		if(document.getElementById("chk_tan_reg").checked==true)
+		{
+		
+		var tan_reg = document.customer_info.chk_tan_reg.value;	
+		
+		}
+		else
+		{
+			var tan_reg=''; 
+		}
+		if(document.getElementById("chk_pan_reg").checked==true)
+		{
+			var pan_reg = document.customer_info.chk_pan_reg.value;	
+		}
+		else
+		{
+			var pan_reg ='';
+		}
+	  
+	  if(document.getElementById("chk_shopact_reg").checked==true)
+		{
+			var shopact_reg = document.customer_info.chk_shopact_reg.value;	
+		}
+		else
+		{
+			var shopact_reg ='';
+		}
+		
+		
+		if(document.getElementById("chk_shopact_renewal").checked==true)
+		{
+			var shopact_renewal = document.customer_info.chk_shopact_renewal.value;	
+		}
+		else
+		{
+		var shopact_renewal ='';	
+		}
+		
+		
+		if(document.getElementById("chk_shopact_cancel").checked==true)
+		{
+			var shopact_cancellation = document.customer_info.chk_shopact_cancel.value;	
+		}
+		else
+		{
+			var shopact_cancellation='';
+		}
+		
+		if(document.getElementById("chk_income_tax_return").checked==true)
+		{
+			var income_tax_return = document.customer_info.chk_income_tax_return.value;	
+		}
+		else
+		{
+			var income_tax_return ='';
+		}
+		if(document.getElementById("chk_vat_reg").checked==true)
+		{
+			var vat_reg = document.customer_info.chk_vat_reg.value;	
+		}
+		else
+		{
+			var vat_reg ='';
+		}
+		
+   
+$.post('../controller/updateclient.php', {token_no:token_no, date:date, client_name:client_name, visitors_name:visitors_name, company:company, contact_no:contact_no, mobile:mobile, intime:intime, outtime:outtime, email:email, client_reply:client_reply, category:category,status:status,department:department,visitor_remark:visitor_remark,office_remark:office_remark, attended_by:attended_by, prepared_by:prepared_by,tan_reg:tan_reg,pan_reg:pan_reg,shopact_reg:shopact_reg,shopact_renewal:shopact_renewal,shopact_cancellation:shopact_cancellation,income_tax_return:income_tax_return, vat_reg:vat_reg, type_of_ct:type_of_ct,assigned_to:assigned_to}, function(data){
+				$('#error').text(data);
+});
+}
+
+//Insert Customer
+function addcustomer(){
+
+       var cust_code = $("#txt_customer_code").val();
+	   var cust_name = $("#txt_customer_name").val();
+	   var cust_group = $("#txt_customer_group").val();
+	   var company = $("#txt_company").val();
+	   var address_1 = $("#txt_customer_address1").val();
+	   var address_2 = $("#txt_customer_address2").val();
+	   var address_3 = $("#txt_customer_address3").val();
+	   var address_4 = $("#txt_customer_address4").val();
+	   
+	   var res_address_1 = $("#txt_customer_res_address1").val();
+	   var res_address_2 = $("#txt_customer_res_address2").val();
+	   var res_address_3 = $("#txt_customer_res_address3").val();
+	   var res_address_4 = $("#txt_customer_res_address4").val();
+	   
+	   var city = $("#txt_city").val();
+	   var pin_code = $("#txt_pin_code").val();
+	   var state = $("#txt_state").val();
+	   var country = $("#txt_country").val();
+	   var res_city = $("#txt_res_city").val();
+	   var res_pin_code = $("#txt_res_pin_code").val();
+	   var res_state = $("#txt_res_state").val();
+	   var res_country = $("#txt_res_country").val();
+	   
+	   var phone = $("#txt_landline").val();
+	   
+	   
+	   
+	   var person_name = $("#txt_person_name").val();
+	   var b_date = $("#txt_bdate").val();
+	   var email = $("#txt_email").val();
+	   var alternate_email = $("#txt_alternate_email").val();
+	   var contact_no = $("#txt_contact_number").val();
+	   var alt_conntact_no = $("#txt_alt_contact_number").val();
+	   var category = $("#txt_category").val();
+	   var work_category= $("#txt_work_category").val();
+	   var pan = $("#txt_pan").val();
+	   
+	   
+	   var role = $("#txt_role").val();
+	   alert(pan+role);
+	   if(role=='Admin' || role=='Manager')
+	   {
+		   alert("in if 1");
+		   if (pan=='')
+		   {
+			   		   alert("in if 2");
+			   var cnfrm = confirm("Do you want to add Customer without PAN ?");
+			   if (cnfrm==false)
+			   {	return false;
+			   }
+			}
+	   }
+	   var tan_no = $("#txt_tan_no").val();
+	   var service_tax_no = $("#txt_service_tax_no").val();
+	   var din = $("#txt_din").val();
+	   var digital_no = $("#txt_digital_no").val()
+       var upload_file = $("#upload_file").val();
+	   var status = $("#cmb_status").val();
+       var regis_date = $("#txt_regis_date").val();
+		 
+$.post('../controller/addcustomer.php', {cust_code:cust_code, cust_name:cust_name, cust_group:cust_group, company:company, address_1:address_1, address_2:address_2, address_3:address_3, address_4:address_4,res_address_1:res_address_1,res_address_2:res_address_2,res_address_3:res_address_3,res_address_4:res_address_4, city:city, pin_code:pin_code, state:state, country:country,res_city:res_city,res_pin_code:res_pin_code,res_state:res_state,res_country:res_country, phone:phone, person_name:person_name, b_date:b_date, email:email, alternate_email:alternate_email, contact_no:contact_no, alt_conntact_no:alt_conntact_no, category:category, work_category:work_category, pan:pan, tan_no:tan_no,service_tax_no:service_tax_no, din:din, digital_no:digital_no, upload_file:upload_file,status:status,regis_date:regis_date}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+//Insert Customer
+function updatecustomer(){
+
+       var cust_code = $("#txt_customer_code").val();
+	   var cust_name = $("#txt_customer_name").val();
+	   var cust_group = $("#txt_customer_group").val();
+	   var company = $("#txt_company").val();
+	   var address_1 = $("#txt_customer_address1").val();
+	   var address_2 = $("#txt_customer_address2").val();
+	   var address_3 = $("#txt_customer_address3").val();
+	   var address_4 = $("#txt_customer_address4").val();
+	   
+	   var res_address_1 = $("#txt_customer_res_address1").val();
+	   var res_address_2 = $("#txt_customer_res_address2").val();
+	   var res_address_3 = $("#txt_customer_res_address3").val();
+	   var res_address_4 = $("#txt_customer_res_address4").val();
+	   var city = $("#txt_city").val();
+	   var pin_code = $("#txt_pin_code").val();
+	   var state = $("#txt_state").val();
+	   var country = $("#txt_country").val();
+	   
+	   var res_city = $("#txt_res_city").val();
+	   var res_pin_code = $("#txt_res_pin_code").val();
+	   var res_state = $("#txt_res_state").val();
+	   var res_country = $("#txt_res_country").val();
+	   
+	   var phone = $("#txt_landline").val();
+	   var person_name = $("#txt_person_name").val();
+	   var b_date = $("#txt_bdate").val();
+	   var email = $("#txt_email").val();
+	   var alternate_email = $("#txt_alternate_email").val();
+	   var contact_no = $("#txt_contact_number").val();
+	   var alt_conntact_no = $("#txt_alt_contact_number").val();
+	   var category = $("#txt_category").val();
+	   var work_category= $("#txt_work_category").val();
+	   var pan = $("#txt_pan").val();
+	   var tan_no = $("#txt_tan_no").val();
+	   var service_tax_no = $("#txt_service_tax_no").val();
+	   var din = $("#txt_din").val();
+	   var digital_no = $("#txt_digital_no").val();
+	   var status = $("#cmb_status").val();
+	   var status_remark = $("#txt_status_remark").val();
+	   var regis_date = $("#txt_regis_date").val();
+	   
+$.post('../controller/updatecustomer.php', {cust_code:cust_code, cust_name:cust_name, cust_group:cust_group,company:company,  address_1:address_1, address_2:address_2, address_3:address_3, address_4:address_4,res_address_1:res_address_1,res_address_2:res_address_2,res_address_3:res_address_3,res_address_4:res_address_4, city:city, pin_code:pin_code, state:state, country:country,res_city:res_city,res_pin_code:res_pin_code,res_state:res_state,res_country:res_country, phone:phone, person_name:person_name, b_date:b_date, email:email, alternate_email:alternate_email, contact_no:contact_no, alt_conntact_no:alt_conntact_no, category:category, work_category:work_category, pan:pan, tan_no:tan_no,service_tax_no:service_tax_no, din:din, digital_no:digital_no,status:status,status_remark:status_remark,regis_date:regis_date}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Insert New Work Register
+function addnewworkreg(){
+
+       var nwr_no = $("#txt_nwr_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_client = $("#txt_name_of_client").val();
+	   var company = $("#txt_company").val();
+	   var department = $("#txt_department").val();
+	   var transfet_to = $("#txt_transfer_to").val();
+	   var tally_vno = $("#txt_tally_vno").val();
+	   var tally_entry_date = $("#txt_tally_entry_date").val();
+	   var work = $("#txt_work").val();
+	   var attended_by = $("#txt_attended_by").val();
+	  
+			
+		
+		 
+$.post('../controller/addnewworkreg.php', {nwr_no:nwr_no, date:date, name_of_client:name_of_client, company:company, department:department, transfet_to:transfet_to, tally_vno:tally_vno, tally_entry_date:tally_entry_date, work:work, attended_by:attended_by}, function(data){
+				$('#error').text(data);
+});
+}
+
+//Update New Work Register
+function updatenewworkreg(){
+
+       var nwr_no = $("#txt_nwr_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_client = $("#txt_name_of_client").val();
+	   var company = $("#txt_company").val();
+	   var department = $("#txt_department").val();
+	   var transfet_to = $("#txt_transfer_to").val();
+	   var tally_vno = $("#txt_tally_vno").val();
+	   var tally_entry_date = $("#txt_tally_entry_date").val();
+	   var work = $("#txt_work").val();
+	   var attended_by = $("#txt_attended_by").val();
+	  
+			
+		
+		 
+$.post('../controller/updatenewworkreg.php', {nwr_no:nwr_no, date:date, name_of_client:name_of_client, company:company, department:department, transfet_to:transfet_to, tally_vno:tally_vno, tally_entry_date:tally_entry_date, work:work, attended_by:attended_by}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+
+
+
+//Insert Complete Work Register
+function addcompleteworkreg(){
+
+       var wcr_no = $("#txt_wcr_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_client = $("#txt_name_of_client").val();
+	   var company = $("#txt_company").val();
+	   var reg_no = $("#txt_reg_no").val();
+	   var tally_rec_no = $("#txt_tally_rec_no").val();
+	   var work_done_by = $("#txt_work_done_by").val();
+	   var amt_rev = $("#txt_amt_reciv").val();
+	   var attended_by = $("#txt_attended_by").val();
+	   var upload_file = $("#upload_file").val();
+			
+		
+		 
+$.post('../controller/addcompleteworkreg.php', {wcr_no:wcr_no, date:date, name_of_client:name_of_client, company:company, reg_no:reg_no, tally_rec_no:tally_rec_no, work_done_by:work_done_by, amt_rev:amt_rev, attended_by:attended_by,upload_file:upload_file}, function(data){
+				$('#error').text(data);
+});
+}
+
+//Update Complete Work Register
+function updatecompleteworkreg(){
+
+        var wcr_no = $("#txt_wcr_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_client = $("#txt_name_of_client").val();
+	   var company = $("#txt_company").val();
+	   var reg_no = $("#txt_reg_no").val();
+	   var tally_rec_no = $("#txt_tally_rec_no").val();
+	   var work_done_by = $("#txt_work_done_by").val();
+	   var amt_rev = $("#txt_amt_reciv").val();
+	   var attended_by = $("#txt_attended_by").val();
+	  
+			
+		
+		 
+$.post('../controller/updatecompleteworkreg.php', {wcr_no:wcr_no, date:date, name_of_client:name_of_client, company:company, reg_no:reg_no, tally_rec_no:tally_rec_no, work_done_by:work_done_by, amt_rev:amt_rev, attended_by:attended_by}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+
+//Insert deparment
+function adddept(){
+
+       var dept_no = $("#txt_dept_no").val();
+	   var dept_name = $("#txt_name_of_dept").val();
+
+$.post('../controller/adddept.php', {dept_no:dept_no, dept_name:dept_name}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+//update Deparment
+function updatedept(){
+
+       var dept_no = $("#txt_dept_no").val();
+	   var dept_name = $("#txt_name_of_dept").val();
+
+$.post('../controller/updatedept.php', {dept_no:dept_no, dept_name:dept_name}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Insert Emp
+function addemp(){
+
+        var emp_no = $("#txt_emp_no").val();
+	    var emp_name = $("#txt_name_of_emp").val();
+        var dept = $("#txt_dept").val();
+		var date_joining = $("#txt_date_joining").val();
+        var grade = $("#cmb_grade").val();
+		var upload_file = $("#upload_file").val();
+$.post('../controller/addemp.php', {emp_no:emp_no, emp_name:emp_name,dept:dept, date_joining:date_joining, grade:grade,upload_file:upload_file}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+//update Emp
+function updateemp(){
+
+        var emp_no = $("#txt_emp_no").val();
+	    var emp_name = $("#txt_name_of_emp").val();
+        var dept = $("#txt_dept").val();
+		var date_joining = $("#txt_date_joining").val();
+        var grade = $("#cmb_grade").val();
+		var status = $("#cmb_status").val();
+		var upload_file = $("#upload_file").val();
+$.post('../controller/updateemp.php', {emp_no:emp_no, emp_name:emp_name,dept:dept, date_joining:date_joining, grade:grade, status:status,upload_file:upload_file}, function(data){
+				$('#error').text(data);
+});
+}
+
+//add Group
+function addgroup(){
+
+      var group_no = $("#txt_group_no").val();
+	   var group_name = $("#txt_group_name").val();
+        var description = $("#txt_description").val();
+	
+$.post('../controller/addgroup.php', {group_no:group_no, group_name:group_name, description:description}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+//add Group
+function updategroup(){
+
+      var group_no = $("#txt_group_no").val();
+	   var group_name = $("#txt_group_name").val();
+        var description = $("#txt_description").val();
+	
+$.post('../controller/updategroup.php', {group_no:group_no, group_name:group_name, description:description}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+//update Emp
+function addcust(){
+
+      var sr_no = $("#txt_sir_no1").val();
+	  var group_no = $("#txt_group_no").val();
+       var cust_name = $("#txt_cust_name").val();
+
+$.post('../controller/addcust.php', {sr_no:sr_no, group_no:group_no, cust_name:cust_name}, function(data){
+				$('#error1').text(data);
+});
+}
+
+function changepassword(){
+	
+	var uname = $("#txt_uname").val();
+	var currentpass = $("#txt_current_password").val();
+	var changepass = $("#txt_change_password").val();
+	var confirmpass = $("#txt_confirm_password").val();
+
+  
+	$.post('../controller/changepassword.php', {uname:uname, currentpass:currentpass, changepass:changepass, confirmpass:confirmpass}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+function servicetaxregister(){
+
+       var str_no = $("#txt_str_no").val();
+	   var nwr_no = $("#txt_nwr_no").val();
+	   var vn_no = $("#txt_vn_no").val();
+	   var token_no = $("#cmb_token_no").val();
+	   var firm_name = $("#txt_name_of_firm").val();
+	   var penalty = $("#txt_penalty").val();
+		  
+		var constitution = '';
+		 for (var i=0; i < document.service_tax_reg.rdb_constitution.length; i++)
+  		 {
+   			if (document.service_tax_reg.rdb_constitution[i].checked)
+     		 {
+       			 constitution = document.service_tax_reg.rdb_constitution[i].value;
+     		 }
+   		}
+		
+		if(constitution == '')
+		{
+		  	 alert("Please Select Constitution");
+		  	return false;
+		}
+		
+	   var name_of_signatory = $("#txt_name_of_signatory").val();
+	   var add_of_place = $("#txt_add_of_place").val();
+		
+		
+
+		if(document.getElementById("electricity_bill_owned").checked==true)
+		{
+			var electricity_owned = document.service_tax_reg.electricity_bill_owned.value;	
+		}
+		else
+		{
+		var electricity_owned ='';	
+		}
+		
+		
+		if(document.getElementById("municipal_tax_receipt_owned").checked==true)
+		{
+			var municipal_tax_receipt_owned = document.service_tax_reg.municipal_tax_receipt_owned.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_owned='';
+		}
+		
+		if(document.getElementById("passport_owned").checked==true)
+		{
+			var passport_owned = document.service_tax_reg.passport_owned.value;	
+		}
+		else
+		{
+			var passport_owned ='';
+		}
+		if(document.getElementById("drive_license_owned").checked==true)
+		{
+			var drive_license_owned = document.service_tax_reg.drive_license_owned.value;	
+		}
+		else
+		{
+			var drive_license_owned ='';
+		}
+		
+		
+
+		if(document.getElementById("electricity_bill_rented").checked==true)
+		{
+			var electricity_bill_rented = document.service_tax_reg.electricity_bill_rented.value;	
+		}
+		else
+		{
+			var electricity_bill_rented='';
+		}
+		
+		if(document.getElementById("municipal_tax_receipt_rented").checked == true)
+		{
+			var municipal_tax_receipt_rented = document.service_tax_reg.municipal_tax_receipt_rented.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_rented = '';
+		}
+		
+		
+		if(document.getElementById("chk_rent_agreement").checked == true)
+		{
+			var rent_agreement = document.service_tax_reg.chk_rent_agreement.value;	
+		}
+		else
+		{
+			var rent_agreement ='';
+		}
+		
+		
+		if(document.getElementById("certificate_rented").checked == true)
+		{
+			var certificate_rented = document.service_tax_reg.certificate_rented.value;	
+		}
+		else
+		{
+			var certificate_rented ='';
+		}
+		
+		
+		if(document.getElementById("chk_other").checked == true)
+		{
+			var other1 = document.service_tax_reg.chk_other.value;	
+		}
+		else
+		{
+			var other1 = '';
+		}
+		
+		var other1_desc = $("#txt_other").val();
+		
+		
+		if(document.getElementById("electricity_bill_address_owned").checked==true)
+		{
+			var electricity_bill_address_owned = document.service_tax_reg.electricity_bill_address_owned.value;	
+		}
+		else
+		{
+		var electricity_bill_address_owned ='';	
+		}
+		
+		
+		if(document.getElementById("municipal_tax_receipt_address_owned").checked==true)
+		{
+			var municipal_tax_receipt_address_owned = document.service_tax_reg.municipal_tax_receipt_address_owned.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_address_owned='';
+		}
+		
+		if(document.getElementById("passport_address_owned").checked==true)
+		{
+			var passport_address_owned = document.service_tax_reg.passport_address_owned.value;	
+		}
+		else
+		{
+			var passport_address_owned ='';
+		}
+		
+		
+		if(document.getElementById("drive_license_address_owned").checked==true)
+		{
+			var drive_license_address_owned = document.service_tax_reg.drive_license_address_owned.value;	
+		}
+		else
+		{
+			var drive_license_address_owned ='';
+		}
+		
+		if(document.getElementById("election_card_address_owned").checked==true)
+		{
+			var election_card_address_owned = document.service_tax_reg.election_card_address_owned.value;	
+		}
+		else
+		{
+			var election_card_address_owned ='';
+		}
+		
+		
+		
+		if(document.getElementById("electricity_bill_address_rented").checked==true)
+		{
+			var electricity_bill_address_rented = document.service_tax_reg.electricity_bill_address_rented.value;	
+		}
+		else
+		{
+			var electricity_bill_address_rented='';
+		}
+		
+		if(document.getElementById("municipal_tax_receipt_address_rented").checked == true)
+		{
+			var municipal_tax_receipt_address_rented = document.service_tax_reg.municipal_tax_receipt_address_rented.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_address_rented ='';
+		}
+		
+		
+		if(document.getElementById("chk_rent_agreement1").checked == true)
+		{
+			var rent_agreement1 = document.service_tax_reg.chk_rent_agreement1.value;	
+		}
+		else
+		{
+			var rent_agreement1 ='';
+		}
+		
+		if(document.getElementById("objection_certificate_address_rented").checked == true)
+		{
+			var objection_certificate_address_rented = document.service_tax_reg.objection_certificate_address_rented.value;	
+		}
+		else
+		{
+			var objection_certificate_address_rented ='';
+		}
+		
+		
+		if(document.getElementById("chk_other_or_not").checked == true)
+		{
+			var other2 = document.service_tax_reg.chk_other_or_not.value;	
+		}
+		else
+		{
+			var other2 = '';
+		}
+		
+		var other2_desc = $("#txt_other1").val();
+		
+		
+	   var date_of_business = $("#txt_date_of_business").val();
+	   var estimated_charges = $("#txt_estimated_charges").val();
+	   
+	   if(document.getElementById("shop_act_license").checked==true)
+		{
+			var shop_act_license = document.service_tax_reg.shop_act_license.value;	
+		}
+		else
+		{
+			var shop_act_license='';
+		}
+		
+		if(document.getElementById("grampanchayat_objection_certificate").checked == true)
+		{
+			var grampanchayat_objection_certificate = document.service_tax_reg.grampanchayat_objection_certificate.value;	
+		}
+		else
+		{
+			var grampanchayat_objection_certificate ='';
+		}
+		
+		if(document.getElementById("pan_of_proprietor").checked == true)
+		{
+			var pan_of_proprietor = document.service_tax_reg.pan_of_proprietor.value;	
+		}
+		else
+		{
+			var pan_of_proprietor ='';
+		}
+		
+		
+		if(document.getElementById("grampanchayat_objection_certificate").checked == true)
+		{
+			var grampanchayat_objection_certificate = document.service_tax_reg.grampanchayat_objection_certificate.value;	
+		}
+		else
+		{
+			var grampanchayat_objection_certificate ='';
+		}
+		
+		if(document.getElementById("pan_of_proprietor").checked == true)
+		{
+			var pan_of_proprietor = document.service_tax_reg.pan_of_proprietor.value;	
+		}
+		else
+		{
+			var pan_of_proprietor ='';
+		}
+		
+		
+		if(document.getElementById("chk_partnership").checked == true)
+		{
+			var partnership1 = document.service_tax_reg.chk_partnership.value;	
+		}
+		else
+		{
+			var partnership1 ='';
+		}
+		
+		
+		if(document.getElementById("chk_private_limited").checked == true)
+		{
+			var pvt_ltd1 = document.service_tax_reg.chk_private_limited.value;	
+		}
+		else
+		{
+			var pvt_ltd1 ='';
+		}
+		
+		
+		if(document.getElementById("chk_directors").checked == true)
+		{
+			var directors = document.service_tax_reg.chk_directors.value;	
+		}
+		else
+		{
+			var directors ='';
+		}
+		
+		
+		var amt_received = '';
+		for (var i=0; i < document.service_tax_reg.rdb_amount_received.length; i++)
+  		 {
+   			if (document.service_tax_reg.rdb_amount_received[i].checked)
+     		 {
+       			 amt_received = document.service_tax_reg.rdb_amount_received[i].value;
+     		 }
+   		}
+		
+		
+		var amt_by = '';
+		for (var i=0; i < document.service_tax_reg.rdb_estimated_charges_by.length; i++)
+  		 {
+   			if (document.service_tax_reg.rdb_estimated_charges_by[i].checked)
+     		 {
+       			 amt_by = document.service_tax_reg.rdb_estimated_charges_by[i].value;
+     		 }
+   		}
+		
+		 var cheque_bank = $("#txt_bank_name").val();
+		 var cheque_bank_branch = $("#txt_bank_branch").val();
+		 var cheque_no = $("#txt_cheque_no").val();
+		 var cheque_date = $("#txt_cheque_date").val();
+		
+	   var nature = $("#txt_nature_provided").val();
+	   var business_branch = $("#txt_business_branch").val();
+	   var bank_name = $("#txt_name_of_bank").val();
+	   var bank_branch = $("#txt_branch").val();
+	   var acc_no = $("#txt_acc_no").val();
+	   
+	   var micr_code = $("#txt_micr_code").val();
+	   var partnership_firm = $("#txt_partnership_firm").val();
+	   var memorandum = $("#txt_private_limited").val();
+	   var profession_tax = $("#txt_profession_tax_no").val();
+	   var prepared_by = $("#txt_prepared_by").val();
+	   var work_done_by = $("#txt_work_done_by").val();		
+		
+		if(document.getElementById("chk_approved_by_client").checked==true)
+		{
+			var approved_by_client = document.service_tax_reg.chk_approved_by_client.value;	
+		}
+		else
+		{
+			var approved_by_client='';
+		}
+		
+		var sanctioned_by = $("#cmb_sanctioned_by").val();
+   
+
+$.post('../controller/service_tax_reg.php', {str_no:str_no, nwr_no:nwr_no, vn_no:vn_no, token_no:token_no, firm_name:firm_name, penalty:penalty, constitution:constitution, name_of_signatory:name_of_signatory, add_of_place:add_of_place, electricity_owned:electricity_owned, municipal_tax_receipt_owned:municipal_tax_receipt_owned, passport_owned:passport_owned, drive_license_owned:drive_license_owned, electricity_bill_rented:electricity_bill_rented, municipal_tax_receipt_rented:municipal_tax_receipt_rented, certificate_rented:certificate_rented, electricity_bill_address_owned:electricity_bill_address_owned, municipal_tax_receipt_address_owned:municipal_tax_receipt_address_owned, passport_address_owned:passport_address_owned, drive_license_address_owned:drive_license_address_owned, election_card_address_owned:election_card_address_owned, electricity_bill_address_rented:electricity_bill_address_rented, municipal_tax_receipt_address_rented:municipal_tax_receipt_address_rented, objection_certificate_address_rented:objection_certificate_address_rented, date_of_business:date_of_business, estimated_charges:estimated_charges, shop_act_license:shop_act_license, grampanchayat_objection_certificate:grampanchayat_objection_certificate, pan_of_proprietor:pan_of_proprietor, partnership1:partnership1, pvt_ltd1:pvt_ltd1, directors:directors, nature:nature, business_branch:business_branch, bank_name:bank_name, bank_branch:bank_branch, acc_no:acc_no, micr_code:micr_code, partnership_firm:partnership_firm, memorandum:memorandum, profession_tax:profession_tax, prepared_by:prepared_by, work_done_by:work_done_by, rent_agreement:rent_agreement, rent_agreement1:rent_agreement1, other1:other1, other1_desc:other1_desc, other2:other2, other2_desc:other2_desc, amt_received:amt_received, amt_by:amt_by, cheque_bank:cheque_bank, cheque_bank_branch:cheque_bank_branch, cheque_no:cheque_no, cheque_date:cheque_date, approved_by_client:approved_by_client, sanctioned_by:sanctioned_by}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+function updateservicetaxregister(){
+
+       var str_no = $("#txt_str_no").val();
+	   var nwr_no = $("#txt_nwr_no").val();
+	   var vn_no = $("#txt_vn_no").val();
+	   var token_no = $("#cmb_token_no").val();
+	   var firm_name = $("#txt_name_of_firm").val();
+	   var penalty = $("#txt_penalty").val();
+	   	   
+		var constitution = '';
+		 for (var i=0; i < document.update_service_tax_reg.rdb_constitution.length; i++)
+  		 {
+   			if (document.update_service_tax_reg.rdb_constitution[i].checked)
+     		 {
+       			 constitution = document.update_service_tax_reg.rdb_constitution[i].value;
+     		 }
+   		}
+		
+		if(constitution == '')
+		{
+		  	 alert("Please Select Constitution");
+		  	return false;
+		}
+		
+	   var name_of_signatory = $("#txt_name_of_signatory").val();
+	   var add_of_place = $("#txt_add_of_place").val();
+		
+		
+		if(document.getElementById("electricity_bill_owned").checked==true)
+		{
+			var electricity_owned = document.update_service_tax_reg.electricity_bill_owned.value;	
+		}
+		else
+		{
+		var electricity_owned ='';	
+		}
+		
+		
+		if(document.getElementById("municipal_tax_receipt_owned").checked==true)
+		{
+			var municipal_tax_receipt_owned = document.update_service_tax_reg.municipal_tax_receipt_owned.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_owned='';
+		}
+		
+		if(document.getElementById("passport_owned").checked==true)
+		{
+			var passport_owned = document.update_service_tax_reg.passport_owned.value;	
+		}
+		else
+		{
+			var passport_owned ='';
+		}
+		if(document.getElementById("drive_license_owned").checked==true)
+		{
+			var drive_license_owned = document.update_service_tax_reg.drive_license_owned.value;	
+		}
+		else
+		{
+			var drive_license_owned ='';
+		}
+		
+		
+		
+		if(document.getElementById("electricity_bill_rented").checked==true)
+		{
+			var electricity_bill_rented = document.update_service_tax_reg.electricity_bill_rented.value;	
+		}
+		else
+		{
+			var electricity_bill_rented='';
+		}
+		
+		if(document.getElementById("municipal_tax_receipt_rented").checked == true)
+		{
+			var municipal_tax_receipt_rented = document.update_service_tax_reg.municipal_tax_receipt_rented.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_rented ='';
+		}
+		
+		if(document.getElementById("chk_rent_agreement").checked == true)
+		{
+			var rent_agreement = document.update_service_tax_reg.chk_rent_agreement.value;	
+		}
+		else
+		{
+			var rent_agreement ='';
+		}
+		
+		
+		if(document.getElementById("certificate_rented").checked == true)
+		{
+			var certificate_rented = document.update_service_tax_reg.certificate_rented.value;	
+		}
+		else
+		{
+			var certificate_rented ='';
+		}
+		
+		
+		if(document.getElementById("chk_other").checked == true)
+		{
+			var other1 = document.update_service_tax_reg.chk_other.value;	
+		}
+		else
+		{
+			var other1 = '';
+		}
+		
+		var other1_desc = $("#txt_other").val();
+		
+		
+		
+		if(document.getElementById("electricity_bill_address_owned").checked==true)
+		{
+			var electricity_bill_address_owned = document.update_service_tax_reg.electricity_bill_address_owned.value;	
+		}
+		else
+		{
+		var electricity_bill_address_owned ='';	
+		}
+		
+		
+		if(document.getElementById("municipal_tax_receipt_address_owned").checked==true)
+		{
+			var municipal_tax_receipt_address_owned = document.update_service_tax_reg.municipal_tax_receipt_address_owned.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_address_owned='';
+		}
+		
+		if(document.getElementById("passport_address_owned").checked==true)
+		{
+			var passport_address_owned = document.update_service_tax_reg.passport_address_owned.value;	
+		}
+		else
+		{
+			var passport_address_owned ='';
+		}
+		
+		
+		if(document.getElementById("drive_license_address_owned").checked==true)
+		{
+			var drive_license_address_owned = document.update_service_tax_reg.drive_license_address_owned.value;	
+		}
+		else
+		{
+			var drive_license_address_owned ='';
+		}
+		
+		if(document.getElementById("election_card_address_owned").checked==true)
+		{
+			var election_card_address_owned = document.update_service_tax_reg.election_card_address_owned.value;	
+		}
+		else
+		{
+			var election_card_address_owned ='';
+		}
+		
+		
+		
+		if(document.getElementById("electricity_bill_address_rented").checked==true)
+		{
+			var electricity_bill_address_rented = document.update_service_tax_reg.electricity_bill_address_rented.value;	
+		}
+		else
+		{
+			var electricity_bill_address_rented='';
+		}
+		
+		if(document.getElementById("municipal_tax_receipt_address_rented").checked == true)
+		{
+			var municipal_tax_receipt_address_rented = document.update_service_tax_reg.municipal_tax_receipt_address_rented.value;	
+		}
+		else
+		{
+			var municipal_tax_receipt_address_rented ='';
+		}
+		
+		
+		if(document.getElementById("chk_rent_agreement1").checked == true)
+		{
+			var rent_agreement1 = document.update_service_tax_reg.chk_rent_agreement1.value;	
+		}
+		else
+		{
+			var rent_agreement1 ='';
+		}
+		
+		
+		if(document.getElementById("objection_certificate_address_rented").checked == true)
+		{
+			var objection_certificate_address_rented = document.update_service_tax_reg.objection_certificate_address_rented.value;	
+		}
+		else
+		{
+			var objection_certificate_address_rented ='';
+		}
+		
+		if(document.getElementById("chk_other_or_not").checked == true)
+		{
+			var other2 = document.update_service_tax_reg.chk_other_or_not.value;	
+		}
+		else
+		{
+			var other2 = '';
+		}
+		
+		var other2_desc = $("#txt_other1").val();
+		
+		
+	   var date_of_business = $("#txt_date_of_business").val();
+	   var estimated_charges = $("#txt_estimated_charges").val();
+	   
+	   if(document.getElementById("shop_act_license").checked==true)
+		{
+			var shop_act_license = document.update_service_tax_reg.shop_act_license.value;	
+		}
+		else
+		{
+			var shop_act_license='';
+		}
+		
+		if(document.getElementById("grampanchayat_objection_certificate").checked == true)
+		{
+			var grampanchayat_objection_certificate = document.update_service_tax_reg.grampanchayat_objection_certificate.value;	
+		}
+		else
+		{
+			var grampanchayat_objection_certificate ='';
+		}
+		
+		if(document.getElementById("pan_of_proprietor").checked == true)
+		{
+			var pan_of_proprietor = document.update_service_tax_reg.pan_of_proprietor.value;	
+		}
+		else
+		{
+			var pan_of_proprietor ='';
+		}
+		
+		
+		if(document.getElementById("grampanchayat_objection_certificate").checked == true)
+		{
+			var grampanchayat_objection_certificate = document.update_service_tax_reg.grampanchayat_objection_certificate.value;	
+		}
+		else
+		{
+			var grampanchayat_objection_certificate ='';
+		}
+		
+		if(document.getElementById("pan_of_proprietor").checked == true)
+		{
+			var pan_of_proprietor = document.update_service_tax_reg.pan_of_proprietor.value;	
+		}
+		else
+		{
+			var pan_of_proprietor ='';
+		}
+		
+		
+		if(document.getElementById("chk_partnership").checked == true)
+		{
+			var partnership1 = document.update_service_tax_reg.chk_partnership.value;	
+		}
+		else
+		{
+			var partnership1 ='';
+		}
+		
+		
+		if(document.getElementById("chk_private_limited").checked == true)
+		{
+			var pvt_ltd1 = document.update_service_tax_reg.chk_private_limited.value;	
+		}
+		else
+		{
+			var pvt_ltd1 ='';
+		}
+		
+		
+		if(document.getElementById("chk_directors").checked == true)
+		{
+			var directors = document.update_service_tax_reg.chk_directors.value;	
+		}
+		else
+		{
+			var directors ='';
+		}
+		
+		var amt_received = '';
+		for (var i=0; i < document.update_service_tax_reg.rdb_amount_received.length; i++)
+  		 {
+   			if (document.update_service_tax_reg.rdb_amount_received[i].checked)
+     		 {
+       			 amt_received = document.update_service_tax_reg.rdb_amount_received[i].value;
+     		 }
+   		}
+		
+		
+		var amt_by = '';
+		for (var i=0; i < document.update_service_tax_reg.rdb_estimated_charges_by.length; i++)
+  		 {
+   			if (document.update_service_tax_reg.rdb_estimated_charges_by[i].checked)
+     		 {
+       			 amt_by = document.update_service_tax_reg.rdb_estimated_charges_by[i].value;
+     		 }
+   		}
+		
+		 var cheque_bank = $("#txt_bank_name").val();
+		 var cheque_bank_branch = $("#txt_bank_branch").val();
+		 var cheque_no = $("#txt_cheque_no").val();
+		 var cheque_date = $("#txt_cheque_date").val();
+		
+	   var nature = $("#txt_nature_provided").val();
+	   var business_branch = $("#txt_business_branch").val();
+	   var bank_name = $("#txt_name_of_bank").val();
+	   var bank_branch = $("#txt_branch").val();
+	   var acc_no = $("#txt_acc_no").val();
+	   
+	   var micr_code = $("#txt_micr_code").val();
+	   var partnership_firm = $("#txt_partnership_firm").val();
+	   var memorandum = $("#txt_private_limited").val();
+	   var profession_tax = $("#txt_profession_tax_no").val();
+	   var prepared_by = $("#txt_prepared_by").val();
+	   var work_done_by = $("#txt_work_done_by").val();		
+	   
+	   if(document.getElementById("chk_approved_by_client").checked==true)
+		{
+			var approved_by_client = document.update_service_tax_reg.chk_approved_by_client.value;	
+		}
+		else
+		{
+			var approved_by_client='';
+		}
+		
+		var sanctioned_by = $("#cmb_sanctioned_by").val();
+		
+   
+$.post('../controller/update_service_tax_reg.php', {str_no:str_no, nwr_no:nwr_no, vn_no:vn_no, token_no:token_no, firm_name:firm_name, penalty:penalty, constitution:constitution, name_of_signatory:name_of_signatory, add_of_place:add_of_place, electricity_owned:electricity_owned, municipal_tax_receipt_owned:municipal_tax_receipt_owned, passport_owned:passport_owned, drive_license_owned:drive_license_owned, electricity_bill_rented:electricity_bill_rented, municipal_tax_receipt_rented:municipal_tax_receipt_rented, certificate_rented:certificate_rented, electricity_bill_address_owned:electricity_bill_address_owned, municipal_tax_receipt_address_owned:municipal_tax_receipt_address_owned, passport_address_owned:passport_address_owned, drive_license_address_owned:drive_license_address_owned, election_card_address_owned:election_card_address_owned, electricity_bill_address_rented:electricity_bill_address_rented, municipal_tax_receipt_address_rented:municipal_tax_receipt_address_rented, objection_certificate_address_rented:objection_certificate_address_rented, date_of_business:date_of_business, estimated_charges:estimated_charges, shop_act_license:shop_act_license, grampanchayat_objection_certificate:grampanchayat_objection_certificate, pan_of_proprietor:pan_of_proprietor, partnership1:partnership1, pvt_ltd1:pvt_ltd1, directors:directors, nature:nature, business_branch:business_branch, bank_name:bank_name, bank_branch:bank_branch, acc_no:acc_no, micr_code:micr_code, partnership_firm:partnership_firm, memorandum:memorandum, profession_tax:profession_tax, prepared_by:prepared_by, work_done_by:work_done_by, rent_agreement:rent_agreement, rent_agreement1:rent_agreement1, other1:other1, other1_desc:other1_desc, other2:other2, other2_desc:other2_desc, amt_received:amt_received, amt_by:amt_by, cheque_bank:cheque_bank, cheque_bank_branch:cheque_bank_branch, cheque_no:cheque_no, cheque_date:cheque_date, approved_by_client:approved_by_client, sanctioned_by:sanctioned_by}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Inset User Role
+function add_user(){
+	
+	
+	
+      var table = document.getElementById('dataTable');
+      var rowCount = table.rows.length;
+		
+	    
+		var user_name = new Array();
+		var password = new Array();
+		var role = new Array();
+		var emp_no = new Array();
+	
+		
+	           for(var i=0; i<rowCount; i++) {
+                var row = table.rows[i];
+	   
+	            var cmb1 = row.cells[2].childNodes[0].value;
+				var txtBox1 = row.cells[3].childNodes[0].value;
+				var txtBox2 = row.cells[4].childNodes[0].value;
+				var txtBox3 = row.cells[5].childNodes[0].value;
+	  
+	  			  emp_no.push(cmb1);
+	              user_name.push(txtBox1);
+				  password.push(txtBox2);
+				  role.push(txtBox3);
+
+
+				}
+	   
+$.post('../controller/add_user.php',{'emp_no[]':emp_no, 'user_name[]':user_name,'password[]':password,'role[]':role}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//add_Inward Record
+
+function add_inward_record(){
+
+       var inward_no = $("#txt_inward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	   var cust_code = $("#txt_cust_code").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var receiver = $("#txt_receiver_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var sales_book_file_period = $("#txt_sales_book_file_period").val();
+	   var sales_flat_file_period = $("#txt_sales_flat_file_period").val();
+	   var sales_box_file_period = $("#txt_sales_box_file_period").val();
+	   
+	   var sales_book_file_remark = $("#txt_sales_book_file_remark").val();
+	   var sales_flat_file_remark = $("#txt_sales_flat_file_remark").val();
+	   var sales_box_file_remark = $("#txt_sales_box_file_remark").val();
+	  
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();
+	   
+	    var other_file_name4 = $("#txt_other_file_name4").val();
+	   var other_file_qty4 = $("#txt_other_file_qty4").val();
+	   
+	    var other_file_name5 = $("#txt_other_file_name5").val();
+	   var other_file_qty5 = $("#txt_other_file_qty5").val();
+	   
+	    var other_file_name6 = $("#txt_other_file_name6").val();
+	   var other_file_qty6 = $("#txt_other_file_qty6").val();
+	   
+	   var total_qty = $("#txt_total_qty").val();
+	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   
+	   	   var purchase_flat_file_period = $("#txt_purchase_flat_file_period").val();
+	   var purchase_box_file_period = $("#txt_purchase_box_file_period").val();
+	   
+	   var purchase_flat_file_remark = $("#txt_purchase_flat_file_remark").val();
+	   var purchase_box_file_remark = $("#txt_purchase_box_file_remark").val();
+
+var bank_statment_folder_period = $("#txt_bank_statment_folder_period").val();
+	   var bank_statment_pass_book_period = $("#txt_bank_statment_pass_book_period").val();
+	   var bank_statment_flat_file_period = $("#txt_bank_statment_flat_file_period").val();
+	   
+	   var bank_statment_folder_remark = $("#txt_bank_statment_folder_remark").val();
+	   var bank_statment_pass_book_remark = $("#txt_bank_statment_pass_book_remark").val();
+	   var bank_statment_flat_file_remark = $("#txt_bank_statment_flat_file_remark").val();
+
+
+	   var loan_statment_folder_period = $("#txt_loan_statment_folder_period").val();
+	   var loan_statment_flat_file_period = $("#txt_loan_statment_flat_file_period").val();
+	   
+	   var loan_statment_folder_remark = $("#txt_loan_statment_folder_remark").val();
+	   var loan_statment_flat_file_remark = $("#txt_loan_statment_flat_file_remark").val();
+
+
+	   var expenses_flat_file_period = $("#txt_expenses_flat_file_period").val();
+	   var expenses_box_file_period = $("#txt_expenses_box_file_period").val();
+	   
+	   var expenses_flat_file_remark = $("#txt_expenses_flat_file_remark").val();
+	   var expenses_box_file_remark = $("#txt_expenses_box_file_remark").val();
+
+	   var other_file_period1 = $("#txt_other_file_period1").val();
+	   var other_file_remark1 = $("#txt_other_file_remark1").val();
+
+	   var other_file_period2 = $("#txt_other_file_period2").val();
+	   var other_file_remark2 = $("#txt_other_file_remark2").val();
+
+	   var other_file_period3 = $("#txt_other_file_period3").val();
+	   var other_file_remark3 = $("#txt_other_file_remark3").val();
+
+
+ var other_file_period4 = $("#txt_other_file_period4").val();
+	   var other_file_remark4 = $("#txt_other_file_remark4").val();
+	   
+	    var other_file_period5 = $("#txt_other_file_period5").val();
+	   var other_file_remark5 = $("#txt_other_file_remark5").val();
+	   
+	    var other_file_period6 = $("#txt_other_file_period6").val();
+	   var other_file_remark6 = $("#txt_other_file_remark6").val();
+	   
+	   var in_time = $("#txt_in_time").val();
+	
+		 
+$.post('../controller/add_inward_record.php', {inward_no:inward_no, date:date, token_no:token_no,cust_code:cust_code, c_b_no:c_b_no, receiver:receiver, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty,other_file_name1:other_file_name1,other_file_qty1:other_file_qty1,other_file_name2:other_file_name2, other_file_qty2:other_file_qty2, other_file_name3:other_file_name3, other_file_qty3:other_file_qty3, other_file_name4:other_file_name4, other_file_qty4:other_file_qty4, other_file_name5:other_file_name5, other_file_qty5:other_file_qty5, other_file_name6:other_file_name6, other_file_qty6:other_file_qty6, total_qty:total_qty, cupboard_location:cupboard_location,  sales_book_file_period:sales_book_file_period, sales_flat_file_period:sales_flat_file_period, sales_box_file_period:sales_box_file_period, sales_book_file_remark:sales_book_file_remark, sales_flat_file_remark:sales_flat_file_remark, sales_box_file_remark:sales_box_file_remark, purchase_flat_file_period:purchase_flat_file_period, purchase_box_file_period:purchase_box_file_period, purchase_flat_file_remark:purchase_flat_file_remark, purchase_box_file_remark:purchase_box_file_remark, bank_statment_folder_period:bank_statment_folder_period, bank_statment_pass_book_period:bank_statment_pass_book_period, bank_statment_flat_file_period:bank_statment_flat_file_period, bank_statment_folder_remark:bank_statment_folder_remark, bank_statment_pass_book_remark:bank_statment_pass_book_remark, bank_statment_flat_file_remark:bank_statment_flat_file_remark, loan_statment_folder_period:loan_statment_folder_period, loan_statment_flat_file_period:loan_statment_flat_file_period, loan_statment_folder_remark:loan_statment_folder_remark, loan_statment_flat_file_remark:loan_statment_flat_file_remark, expenses_flat_file_period:expenses_flat_file_period, expenses_box_file_period:expenses_box_file_period, expenses_flat_file_remark:expenses_flat_file_remark, expenses_box_file_remark:expenses_box_file_remark, other_file_period1:other_file_period1, other_file_remark1:other_file_remark1, other_file_period2:other_file_period2, other_file_remark2:other_file_remark2, other_file_period3:other_file_period3, other_file_remark3:other_file_remark3, other_file_remark4:other_file_remark4, other_file_remark5:other_file_remark5, other_file_remark6:other_file_remark6, other_file_period4:other_file_period4, other_file_period5:other_file_period5, other_file_period6:other_file_period6,in_time:in_time}, function(data){
+				$('#error_11').text(data);
+});
+}
+
+
+
+//add_Inward Record
+
+function update_inward_record(){
+
+       var inward_no = $("#txt_inward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	  var cust_code = $("#txt_client_name").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var receiver = $("#txt_receiver_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var sales_book_file_period = $("#txt_sales_book_file_period").val();
+	   var sales_flat_file_period = $("#txt_sales_flat_file_period").val();
+	   var sales_box_file_period = $("#txt_sales_box_file_period").val();
+	   
+	   var sales_book_file_remark = $("#txt_sales_book_file_remark").val();
+	   var sales_flat_file_remark = $("#txt_sales_flat_file_remark").val();
+	   var sales_box_file_remark = $("#txt_sales_box_file_remark").val();
+	  
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();
+	   
+	    var other_file_name4 = $("#txt_other_file_name4").val();
+	   var other_file_qty4 = $("#txt_other_file_qty4").val();
+	   
+	    var other_file_name5 = $("#txt_other_file_name5").val();
+	   var other_file_qty5 = $("#txt_other_file_qty5").val();
+	   
+	    var other_file_name6 = $("#txt_other_file_name6").val();
+	   var other_file_qty6 = $("#txt_other_file_qty6").val();
+	   
+	   var total_qty = $("#txt_total_qty").val();
+	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   
+	   	   var purchase_flat_file_period = $("#txt_purchase_flat_file_period").val();
+	   var purchase_box_file_period = $("#txt_purchase_box_file_period").val();
+	   
+	   var purchase_flat_file_remark = $("#txt_purchase_flat_file_remark").val();
+	   var purchase_box_file_remark = $("#txt_purchase_box_file_remark").val();
+
+var bank_statment_folder_period = $("#txt_bank_statment_folder_period").val();
+	   var bank_statment_pass_book_period = $("#txt_bank_statment_pass_book_period").val();
+	   var bank_statment_flat_file_period = $("#txt_bank_statment_flat_file_period").val();
+	   
+	   var bank_statment_folder_remark = $("#txt_bank_statment_folder_remark").val();
+	   var bank_statment_pass_book_remark = $("#txt_bank_statment_pass_book_remark").val();
+	   var bank_statment_flat_file_remark = $("#txt_bank_statment_flat_file_remark").val();
+
+
+	   var loan_statment_folder_period = $("#txt_loan_statment_folder_period").val();
+	   var loan_statment_flat_file_period = $("#txt_loan_statment_flat_file_period").val();
+	   
+	   var loan_statment_folder_remark = $("#txt_loan_statment_folder_remark").val();
+	   var loan_statment_flat_file_remark = $("#txt_loan_statment_flat_file_remark").val();
+
+
+	   var expenses_flat_file_period = $("#txt_expenses_flat_file_period").val();
+	   var expenses_box_file_period = $("#txt_expenses_box_file_period").val();
+	   
+	   var expenses_flat_file_remark = $("#txt_expenses_flat_file_remark").val();
+	   var expenses_box_file_remark = $("#txt_expenses_box_file_remark").val();
+
+	   var other_file_period1 = $("#txt_other_file_period1").val();
+	   var other_file_remark1 = $("#txt_other_file_remark1").val();
+
+	   var other_file_period2 = $("#txt_other_file_period2").val();
+	   var other_file_remark2 = $("#txt_other_file_remark2").val();
+
+	   var other_file_period3 = $("#txt_other_file_period3").val();
+	   var other_file_remark3 = $("#txt_other_file_remark3").val();
+	   
+	    var other_file_period4 = $("#txt_other_file_period4").val();
+	   var other_file_remark4 = $("#txt_other_file_remark4").val();
+	   
+	    var other_file_period5 = $("#txt_other_file_period5").val();
+	   var other_file_remark5 = $("#txt_other_file_remark5").val();
+	   
+	    var other_file_period6 = $("#txt_other_file_period6").val();
+	   var other_file_remark6 = $("#txt_other_file_remark6").val();
+
+	
+		 
+$.post('../controller/update_inward_record.php', {inward_no:inward_no, date:date, token_no:token_no,cust_code:cust_code, c_b_no:c_b_no, receiver:receiver, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty,other_file_name1:other_file_name1,other_file_qty1:other_file_qty1,other_file_name2:other_file_name2, other_file_qty2:other_file_qty2, other_file_name3:other_file_name3, other_file_qty3:other_file_qty3, other_file_name4:other_file_name4, other_file_qty4:other_file_qty4, other_file_name5:other_file_name5, other_file_qty5:other_file_qty5, other_file_name6:other_file_name6, other_file_qty6:other_file_qty6, total_qty:total_qty, cupboard_location:cupboard_location,  sales_book_file_period:sales_book_file_period, sales_flat_file_period:sales_flat_file_period, sales_box_file_period:sales_box_file_period, sales_book_file_remark:sales_book_file_remark, sales_flat_file_remark:sales_flat_file_remark, sales_box_file_remark:sales_box_file_remark, purchase_flat_file_period:purchase_flat_file_period, purchase_box_file_period:purchase_box_file_period, purchase_flat_file_remark:purchase_flat_file_remark, purchase_box_file_remark:purchase_box_file_remark, bank_statment_folder_period:bank_statment_folder_period, bank_statment_pass_book_period:bank_statment_pass_book_period, bank_statment_flat_file_period:bank_statment_flat_file_period, bank_statment_folder_remark:bank_statment_folder_remark, bank_statment_pass_book_remark:bank_statment_pass_book_remark, bank_statment_flat_file_remark:bank_statment_flat_file_remark, loan_statment_folder_period:loan_statment_folder_period, loan_statment_flat_file_period:loan_statment_flat_file_period, loan_statment_folder_remark:loan_statment_folder_remark, loan_statment_flat_file_remark:loan_statment_flat_file_remark, expenses_flat_file_period:expenses_flat_file_period, expenses_box_file_period:expenses_box_file_period, expenses_flat_file_remark:expenses_flat_file_remark, expenses_box_file_remark:expenses_box_file_remark, other_file_period1:other_file_period1, other_file_remark1:other_file_remark1, other_file_period2:other_file_period2, other_file_remark2:other_file_remark2, other_file_period3:other_file_period3, other_file_remark3:other_file_remark3, other_file_remark4:other_file_remark4, other_file_remark5:other_file_remark5, other_file_remark6:other_file_remark6, other_file_period4:other_file_period4, other_file_period5:other_file_period5, other_file_period6:other_file_period6}, function(data){
+				$('#error_12').text(data);
+});
+}
+
+function post_to_stock(){
+
+
+       var inward_no = $("#txt_inward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	   var cust_code = $("#txt_client_name").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var receiver = $("#txt_receiver_name").val();
+	  
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();
+	   
+	    var other_file_name4 = $("#txt_other_file_name4").val();
+	   var other_file_qty4 = $("#txt_other_file_qty4").val();
+	   
+	    var other_file_name5 = $("#txt_other_file_name5").val();
+	   var other_file_qty5 = $("#txt_other_file_qty5").val();
+	   
+	    var other_file_name6 = $("#txt_other_file_name6").val();
+	   var other_file_qty6 = $("#txt_other_file_qty6").val();
+	   
+	   var total_qty = $("#txt_total_qty").val();
+	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   
+	
+		 
+$.post('../controller/post_to_stock.php', {inward_no:inward_no, date:date,token_no:token_no,cust_code:cust_code, c_b_no:c_b_no, receiver:receiver, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty,other_file_name1:other_file_name1,other_file_qty1:other_file_qty1,other_file_name2:other_file_name2, other_file_qty2:other_file_qty2, other_file_name3:other_file_name3, other_file_qty3:other_file_qty3, other_file_name4:other_file_name4, other_file_qty4:other_file_qty4, other_file_name5:other_file_name5, other_file_qty5:other_file_qty5, other_file_name6:other_file_name6, other_file_qty6:other_file_qty6, total_qty:total_qty, cupboard_location:cupboard_location}, function(data){
+				$('#error_12').text(data);
+});
+}
+
+
+
+
+
+//add Outward Record
+
+function add_outward_record(){
+
+       var outward_no = $("#txt_outward_no").val();
+	   var inward_no = $("#txt_inward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	   var cust_code = $("#txt_client_name").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var giver = $("#txt_giver_name").val();
+	   var visitor = $("#txt_visitor_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var kqty = $("#txt_k").val();
+	    var discre = $("#txt_discrepancy").val();
+	
+	   var other_file_name = new Array();
+	   var other_file_qty = new Array();
+
+	   for(i=0;i<kqty;i++)
+	   {
+		   var a = $("#txt_other_file_name"+i).val();
+		   var b = $("#txt_other_file_qty"+i).val();
+
+		   other_file_name.push(a);
+		   other_file_qty.push(b);
+	   }
+	   if(kqty == 0)
+	   {
+		  var a = $("#txt_other_file_name0").val();
+		   var b = $("#txt_other_file_qty0").val();
+
+		   other_file_name.push(a);
+		   other_file_qty.push(b);  
+	   }
+	 /*  var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();*/
+	   
+	   var total_qty = $("#txt_total_qty").val();	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   var in_time = $("#txt_in_time").val();
+	
+		 
+$.post('../controller/add_outward_record.php', {outward_no:outward_no,inward_no:inward_no, date:date,token_no:token_no,cust_code:cust_code, c_b_no:c_b_no, giver:giver, visitor:visitor, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty, 'other_file_name[]':other_file_name, 'other_file_qty[]':other_file_qty, total_qty:total_qty, cupboard_location:cupboard_location, discre:discre,in_time:in_time}, function(data){
+				$('#error_13').text(data);
+});
+}
+
+
+//add_Inward Record
+
+function update_outward_record(){
+
+       var outward_no = $("#txt_outward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var giver = $("#txt_giver_name").val();
+	   var visitor = $("#txt_visitor_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var kqty = $("#txt_k").val();
+	   var other_file_name = new Array();
+	   var other_file_qty = new Array();
+
+	   for(i=0;i<kqty;i++)
+	   {
+		   var a = $("#txt_other_file_name"+i).val();
+		   var b = $("#txt_other_file_qty"+i).val();
+
+		   other_file_name.push(a);
+		   other_file_qty.push(b);
+	   }
+	   if(kqty == 0)
+	   {
+		  var a = $("#txt_other_file_name0").val();
+		   var b = $("#txt_other_file_qty0").val();
+
+		   other_file_name.push(a);
+		   other_file_qty.push(b);  
+	   }
+	   
+	/*   var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();*/
+	   
+	   var total_qty = $("#txt_total_qty").val();
+	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   
+	
+		 
+$.post('../controller/update_outward_record.php', {outward_no:outward_no, date:date,token_no:token_no, c_b_no:c_b_no, giver:giver, visitor:visitor, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty,'other_file_name[]':other_file_name, 'other_file_qty[]':other_file_qty, total_qty:total_qty, cupboard_location:cupboard_location}, function(data){
+				$('#error_12').text(data);
+});
+}
+
+
+
+function post_to_stock_outward(){
+
+
+       var outward_no = $("#txt_outward_no").val();
+	   var date = $("#txt_date").val();
+	   var token_no = $("#txt_token_no").val();
+	   var cust_code = $("#txt_client_name").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var giver = $("#txt_giver_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	  /* var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();*/
+	   
+	   var kqty = $("#txt_k").val();
+	   
+	   var other_file_name1 = new Array();
+	   var other_file_qty1 = new Array();
+
+	   for(i=0;i<kqty;i++)
+	   {
+		   var a = $("#txt_other_file_name"+i).val();
+		   var b = $("#txt_other_file_qty"+i).val();
+
+		   other_file_name1.push(a);
+		   other_file_qty1.push(b);
+	   }
+
+	  if(kqty == 0)
+	   {
+		  var a = $("#txt_other_file_name0").val();
+		  var b = $("#txt_other_file_qty0").val();
+
+		   other_file_name1.push(a);
+		   other_file_qty1.push(b);  
+	   }
+	   
+	   var total_qty = $("#txt_total_qty").val();	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+
+		
+$.post('../controller/post_to_stock_outward.php', {outward_no:outward_no, date:date, token_no:token_no, cust_code:cust_code, c_b_no:c_b_no, giver:giver, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty, expenses_box_file_qty:expenses_box_file_qty, 'other_file_name1[]':other_file_name1, 'other_file_qty1[]':other_file_qty1, total_qty:total_qty, cupboard_location:cupboard_location}, function(data){
+				$('#error_12').text(data);
+});
+}
+
+
+function addroles(){
+	
+	var role = $("#cmb_roles").val();
+	var feature = new Array();
+	
+	var links = new Array();
+	var loc = new Array();
+	var parent = new Array();
+	var priority = new Array();
+	
+	var btn_add_roles = document.getElementById("btn_add_roles");
+ 	for(var i=0; i<document.roles.chk_feature.length; i++)
+  	{  
+	           if(role == 'select')
+				{
+				  alert("Please Select Role");
+				  return false;	
+				}
+   			if(document.roles.chk_feature[i].checked)
+     		 {
+       			 var f = document.roles.chk_feature[i].value;
+				
+				var txtBox1 = $("#txt_link"+i).val();
+				var txtBox2 = $("#txt_location"+i).val();
+				var txtBox3 = $("#txt_parent"+i).val();
+				var txtBox4 = $("#txt_priority"+i).val();
+				
+				links.push(txtBox1);
+				loc.push(txtBox2);
+				parent.push(txtBox3);
+				priority.push(txtBox4);
+				
+				feature.push(f);
+     		 }
+   	}
+	
+	
+	
+	  
+		
+	$.post('../controller/addroles.php', {role:role, 'feature[]':feature, 'links[]':links, 'loc[]':loc, 'parent[]':parent, 'priority[]':priority}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+function updateroles(){
+	
+	var role = $("#txt_role").val();
+	var feature = new Array();
+	
+	var links = new Array();
+	var loc = new Array();
+	var parent = new Array();
+	var priority = new Array();
+	
+ 	for(var i=0; i<document.roles.chk_feature.length; i++)
+  	{
+   			if(document.roles.chk_feature[i].checked)
+     		 {
+       			 var f = document.roles.chk_feature[i].value;
+				 
+				var txtBox1 = $("#txt_link"+i).val();
+				var txtBox2 = $("#txt_location"+i).val();
+				var txtBox3 = $("#txt_parent"+i).val();
+				var txtBox4 = $("#txt_priority"+i).val();
+				
+				links.push(txtBox1);
+				loc.push(txtBox2);
+				parent.push(txtBox3);
+				priority.push(txtBox4);
+				
+				feature.push(f);
+     		 }
+   	}
+	$.post('../controller/updateroles.php', {role:role, 'feature[]':feature, 'links[]':links, 'loc[]':loc, 'parent[]':parent, 'priority[]':priority}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+function add_existing_stock(){
+
+	   var date = $("#txt_date").val();
+	   var cust_code = $("#txt_client_name").val();
+	   var c_b_no = $("#txt_c_b_no").val();
+	   var receiver = $("#txt_receiver_name").val();
+	   
+	   var sales_book_file_qty = $("#txt_sales_book_file_qty").val();
+	   var sales_flat_file_qty = $("#txt_sales_flat_file_qty").val();
+	   var sales_box_file_qty = $("#txt_sales_box_file_qty").val();
+	   
+	   var sales_book_file_period = $("#txt_sales_book_file_period").val();
+	   var sales_flat_file_period = $("#txt_sales_flat_file_period").val();
+	   var sales_box_file_period = $("#txt_sales_box_file_period").val();
+	   
+	   var sales_book_file_remark = $("#txt_sales_book_file_remark").val();
+	   var sales_flat_file_remark = $("#txt_sales_flat_file_remark").val();
+	   var sales_box_file_remark = $("#txt_sales_box_file_remark").val();
+	  
+	   var purchase_flat_file_qty = $("#txt_purchase_flat_file_qty").val();
+	   var purchase_box_file_qty = $("#txt_purchase_box_file_qty").val();
+	   
+	   var purchase_flat_file_period = $("#txt_purchase_flat_file_period").val();
+	   var purchase_box_file_period = $("#txt_purchase_box_file_period").val();
+	   
+	   var purchase_flat_file_remark = $("#txt_purchase_flat_file_remark").val();
+	   var purchase_box_file_remark = $("#txt_purchase_box_file_remark").val();
+	   
+	   var bank_statment_folder_qty = $("#txt_bank_statment_folder_qty").val();
+	   var bank_statment_pass_book_qty = $("#txt_bank_statment_pass_book_qty").val();
+	   var bank_statment_flat_file_qty = $("#txt_bank_statment_flat_file_qty").val();
+	   
+	   var bank_statment_folder_period = $("#txt_bank_statment_folder_period").val();
+	   var bank_statment_pass_book_period = $("#txt_bank_statment_pass_book_period").val();
+	   var bank_statment_flat_file_period = $("#txt_bank_statment_flat_file_period").val();
+	   
+	   var bank_statment_folder_remark = $("#txt_bank_statment_folder_remark").val();
+	   var bank_statment_pass_book_remark = $("#txt_bank_statment_pass_book_remark").val();
+	   var bank_statment_flat_file_remark = $("#txt_bank_statment_flat_file_remark").val();
+	   
+	   var loan_statment_folder_qty = $("#txt_loan_statment_folder_qty").val();
+	   var loan_statment_flat_file_qty = $("#txt_loan_statment_flat_file_qty").val();
+	   
+	   var loan_statment_folder_period = $("#txt_loan_statment_folder_period").val();
+	   var loan_statment_flat_file_period = $("#txt_loan_statment_flat_file_period").val();
+	   
+	   var loan_statment_folder_remark = $("#txt_loan_statment_folder_remark").val();
+	   var loan_statment_flat_file_remark = $("#txt_loan_statment_flat_file_remark").val();
+	   
+	   var expenses_flat_file_qty = $("#txt_expenses_flat_file_qty").val();
+	   var expenses_box_file_qty = $("#txt_expenses_box_file_qty").val();
+	   
+	   var expenses_flat_file_period = $("#txt_expenses_flat_file_period").val();
+	   var expenses_box_file_period = $("#txt_expenses_box_file_period").val();
+	   
+	   var expenses_flat_file_remark = $("#txt_expenses_flat_file_remark").val();
+	   var expenses_box_file_remark = $("#txt_expenses_box_file_remark").val();
+	   
+	   var other_file_name1 = $("#txt_other_file_name1").val();
+	   var other_file_qty1 = $("#txt_other_file_qty1").val();
+	   
+	   var other_file_period1 = $("#txt_other_file_period1").val();
+	   var other_file_remark1 = $("#txt_other_file_remark1").val();
+	   	   
+	   var other_file_name2 = $("#txt_other_file_name2").val();
+	   var other_file_qty2 = $("#txt_other_file_qty2").val();
+	   
+	   var other_file_period2 = $("#txt_other_file_period2").val();
+	   var other_file_remark2 = $("#txt_other_file_remark2").val();
+	   
+	   var other_file_name3 = $("#txt_other_file_name3").val();
+	   var other_file_qty3 = $("#txt_other_file_qty3").val();
+	   
+	   var other_file_period3 = $("#txt_other_file_period3").val();
+	   var other_file_remark3 = $("#txt_other_file_remark3").val();
+
+	   
+	   var total_qty = $("#txt_total_qty").val();
+	   
+	   var cupboard_location = $("#txt_cupboard_location").val();
+	   
+	
+		 
+$.post('../controller/add_existing_stock.php', {date:date, cust_code:cust_code, c_b_no:c_b_no, receiver:receiver, sales_book_file_qty:sales_book_file_qty, sales_flat_file_qty:sales_flat_file_qty, sales_box_file_qty:sales_box_file_qty,purchase_flat_file_qty:purchase_flat_file_qty,purchase_box_file_qty:purchase_box_file_qty,bank_statment_folder_qty:bank_statment_folder_qty,bank_statment_pass_book_qty:bank_statment_pass_book_qty, bank_statment_flat_file_qty:bank_statment_flat_file_qty, loan_statment_folder_qty:loan_statment_folder_qty, loan_statment_flat_file_qty:loan_statment_flat_file_qty, expenses_flat_file_qty:expenses_flat_file_qty,expenses_box_file_qty:expenses_box_file_qty,other_file_name1:other_file_name1,other_file_qty1:other_file_qty1,other_file_name2:other_file_name2, other_file_qty2:other_file_qty2, other_file_name3:other_file_name3, other_file_qty3:other_file_qty3, total_qty:total_qty, cupboard_location:cupboard_location, sales_book_file_period:sales_book_file_period, sales_flat_file_period:sales_flat_file_period, sales_box_file_period:sales_box_file_period, sales_book_file_remark:sales_book_file_remark, sales_flat_file_remark:sales_flat_file_remark, sales_box_file_remark:sales_box_file_remark, purchase_flat_file_period:purchase_flat_file_period, purchase_box_file_period:purchase_box_file_period, purchase_flat_file_remark:purchase_flat_file_remark, purchase_box_file_remark:purchase_box_file_remark, bank_statment_folder_period:bank_statment_folder_period, bank_statment_pass_book_period:bank_statment_pass_book_period, bank_statment_flat_file_period:bank_statment_flat_file_period, bank_statment_folder_remark:bank_statment_folder_remark, bank_statment_pass_book_remark:bank_statment_pass_book_remark, bank_statment_flat_file_remark:bank_statment_flat_file_remark, loan_statment_folder_period:loan_statment_folder_period, loan_statment_flat_file_period:loan_statment_flat_file_period, loan_statment_folder_remark:loan_statment_folder_remark, loan_statment_flat_file_remark:loan_statment_flat_file_remark, expenses_flat_file_period:expenses_flat_file_period, expenses_box_file_period:expenses_box_file_period, expenses_flat_file_remark:expenses_flat_file_remark, expenses_box_file_remark:expenses_box_file_remark, other_file_period1:other_file_period1, other_file_remark1:other_file_remark1, other_file_period2:other_file_period2, other_file_remark2:other_file_remark2, other_file_period3:other_file_period3, other_file_remark3:other_file_remark3}, function(data){
+				$('#error_11').text(data);
+});
+}
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_create_courier').click(function(){
+								
+			create_courier();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_accept').click(function(){
+			accept_courier();			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_approve').click(function(){
+			approve_courier();			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_deliver').click(function(){
+			deliver_courier();			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_authorize').click(function(){
+			authorize_courier();			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_return').click(function(){
+			return_courier();			   
+});
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_dispatch').click(function(){
+			dispatch_courier();			   
+});
+
+function create_courier(){
+
+var courier_code = $("#txt_courier_code").val();
+var type = '';
+ for (var i=0; i < document.frm_courier.rd_type.length; i++)
+  		 {
+   			if (document.frm_courier.rd_type[i].checked)
+     		 {
+       			 type = document.frm_courier.rd_type[i].value;
+     		 }
+   		}
+
+var customer_code = $("#cmb_customer_code").val();
+var content_1 = $("#txt_content_1").val();
+var content_2 = $("#txt_content_2").val();
+var content_3 = $("#txt_content_3").val();
+var content_4 = $("#txt_content_4").val();
+var content_5 = $("#txt_content_5").val();
+var remarks = $("#txt_remarks").val();
+var courier_company_code = $("#cmb_courier_company_code").val();
+var status = $("#txt_status").val();
+var created_by = $("#txt_created_by").val();
+var created_date = $("#txt_created_date").val();
+var created_by_department = $("#txt_created_by_department").val();
+var created_remarks = $("#txt_created_remarks").val();
+var in_time = $("#txt_intime").val();
+
+
+ var objA1 = document.getElementById('btn_create_courier');
+
+var a = document.getElementById('txt_courier_code').value;
+var b = document.getElementById('cmb_customer_code').value;
+var c = document.getElementById('txt_content_1').value;
+var d = document.getElementById('cmb_courier_company_code').value;
+
+ if(a!='' && b!='Select' && c!='' && d!='select')
+{
+  objA1.disabled = true;
+
+}
+
+
+$.post('../controller/create_courier.php',{courier_code:courier_code,type:type,customer_code:customer_code,content_1:content_1,content_2:content_2,content_3:content_3,content_4:content_4,content_5:content_5,remarks:remarks,courier_company_code:courier_company_code,status:status,created_by:created_by,created_date:created_date,created_by_department:created_by_department,created_remarks:created_remarks,in_time:in_time}, function(data){
+				$('#error').text(data);
+				
+});
+}
+
+
+function accept_courier(){
+var courier_code = $("#txt_courier_code").val();
+var accepted_on = $("#txt_accepted_on").val();
+var accepted_by= $("#txt_accepted_by").val();
+var accepted_remarks = $("#txt_accepted_remarks").val();
+
+				
+$.post('../controller/accept_courier.php', {courier_code:courier_code,accepted_on:accepted_on,accepted_by:accepted_by,accepted_remarks:accepted_remarks}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+function approve_courier(){
+var courier_code = $("#txt_courier_code").val();
+var approved_ok = '';
+ for (var i=0; i < document.frm_courier.rd_approved_ok.length; i++)
+  		 {
+   			if (document.frm_courier.rd_approved_ok[i].checked)
+     		 {
+       			 approved_ok = document.frm_courier.rd_approved_ok[i].value;
+     		 }
+   		}
+var approved_date = $("#txt_approved_date").val();
+var approved_by = $("#txt_approved_by").val();
+var approved_remarks = $("#txt_approved_remarks").val();
+	 
+				
+$.post('../controller/approve_courier.php', {courier_code:courier_code,approved_ok:approved_ok,approved_date:approved_date,approved_by:approved_by,approved_remarks:approved_remarks}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+function deliver_courier(){
+var courier_code = $("#txt_courier_code").val();
+var delivered_code = $("#txt_delivered_code").val();
+var delivered_date = $("#txt_delivered_date").val();
+var delivered_remarks = $("#txt_delivered_remarks").val();
+var delivery_acknowledged_by = $("#txt_delivery_acknowledged_by").val();
+				
+$.post('../controller/deliver_courier.php', {courier_code:courier_code,delivered_code:delivered_code,delivered_date:delivered_date,delivered_remarks:delivered_remarks,delivery_acknowledged_by:delivery_acknowledged_by}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+function authorize_courier(){
+var courier_code = $("#txt_courier_code").val();
+var authorized_date = $("#txt_authorized_date").val();
+var authorized_by = $("#txt_authorized_by").val();
+var authorized_remarks = $("#txt_authorized_remarks").val();
+
+	 
+				
+$.post('../controller/authorize_courier.php', {courier_code:courier_code,authorized_date:authorized_date,authorized_by:authorized_by,authorized_remarks:authorized_remarks}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+function return_courier(){
+var courier_code = $("#txt_courier_code").val();
+var returned_date = $("#txt_returned_date").val();
+var return_accepted_by = $("#txt_return_accepted_by").val();
+var returned_reason = $("#txt_returned_reason").val();
+var returned_remarks = $("#txt_returned_remarks").val();
+
+	 
+				
+$.post('../controller/return_courier.php', {courier_code:courier_code,returned_date:returned_date,return_accepted_by:return_accepted_by,returned_reason:returned_reason,returned_remarks:returned_remarks}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+
+function dispatch_courier(){
+var courier_code = $("#txt_courier_code").val();
+var dispatched_on = $("#txt_dispatched_on").val();
+var dispatched_by = $("#txt_dispatched_by_no").val();
+var dispatch_to_person = $("#txt_dispatch_to_person").val();
+var contact_no = $("#txt_contact_no").val();
+var out_time = $("#txt_outtime").val();
+
+	 
+				
+$.post('../controller/dispatch_courier.php', {courier_code:courier_code,dispatched_on:dispatched_on,dispatched_by:dispatched_by,dispatch_to_person:dispatch_to_person,contact_no:contact_no,out_time:out_time}, function(data){
+
+				$('#error').text(data);
+				
+});
+}
+
+//code for memo
+
+function create_memo(){
+
+var memo_code = $("#txt_memo_code").val();
+var priority = '';
+ for (var i=0; i < document.frm_memo.rd_priority.length; i++)
+  		 {
+   			if (document.frm_memo.rd_priority[i].checked)
+     		 {
+       			 priority = document.frm_memo.rd_priority[i].value;
+     		 }
+   		}
+var issued_to = $("#cmb_issued_to").val();
+var content_1 = $("#txt_content_1").val();
+var content_2 = $("#txt_content_2").val();
+var content_3 = $("#txt_content_3").val();
+var content_4 = $("#txt_content_4").val();
+var content_5 = $("#txt_content_5").val();
+var content_6 = $("#txt_content_6").val();
+var content_7 = $("#txt_content_7").val();
+var content_8 = $("#txt_content_8").val();
+var content_9 = $("#txt_content_9").val();
+var content_10 = $("#txt_content_10").val();
+
+var remarks = $("#txt_remarks").val();
+
+var status = $("#txt_status").val();
+var created_by = $("#txt_created_by").val();
+var issued_date = $("#txt_issued_date").val();
+var created_by_department = $("#txt_created_by_department").val();
+var created_remarks = $("#txt_created_remarks").val();
+var issued_time = $("#txt_issued_time").val();
+var client_code = $("#cmb_client_code").val();
+var subject = $("#txt_subject").val();
+var cc_1 = $("#cmb_cc_1").val();
+if (cc_1=='Select')
+{	cc_1='';	}
+var cc_2 = $("#cmb_cc_2").val();
+if (cc_2=='Select')
+{	cc_2='';	}
+var cc_3 = $("#cmb_cc_3").val();
+if (cc_3=='Select')
+{	cc_3='';	}
+
+
+
+
+var objA1 = document.getElementById('btn_create_memo');
+
+var a = document.getElementById('txt_memo_code').value;
+var b = document.getElementById('cmb_issued_to').value;
+var c = document.getElementById('txt_content_1').value;
+var d = document.getElementById('cmb_client_code').value;
+
+ if(a!='' && b!='Select' && c!='' && d!='')
+{
+  objA1.disabled = true;
+}
+
+
+$.post('../controller/create_memo.php',{memo_code:memo_code,priority:priority,issued_to:issued_to,content_1:content_1,content_2:content_2,content_3:content_3,content_4:content_4,content_5:content_5,content_6:content_6,content_7:content_7,content_8:content_8,content_9:content_9,content_10:content_10,remarks:remarks,status:status,created_by:created_by,issued_date:issued_date,created_by_department:created_by_department,created_remarks:created_remarks,issued_time:issued_time,client_code:client_code,subject:subject,cc_1:cc_1,cc_2:cc_2,cc_3:cc_3}, function(data){
+				$('#error').text(data);
+				
+});
+
+}
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_update').click(function(){
+			memo_update();			   
+});
+
+function memo_update(){
+var memo_code = $("#txt_memo_code").val();
+var content1 = $("#txt_content_1").val();
+var content2 = $("#txt_content_2").val();
+var content3 = $("#txt_content_3").val();
+var content4 = $("#txt_content_4").val();
+var content5 = $("#txt_content_5").val();
+var content6 = $("#txt_content_6").val();
+var content7 = $("#txt_content_7").val();
+var content8 = $("#txt_content_8").val();
+var content9 = $("#txt_content_9").val();
+var content10 = $("#txt_content_10").val();
+var remarks = $("#txt_remarks").val();
+$.post('../controller/memo_update.php', {memo_code:memo_code,content1:content1,content2:content2,content3:content3,content4:content4,content5:content5,content6:content6,content7:content7,content8:content8,content9:content9,content10:content10,remarks:remarks}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_complete').click(function(){
+			complete_memo();			   
+});
+
+function complete_memo(){
+	    var rejected_remarks_new = $("#txt_rejected_remarks_new").val();
+	if (rejected_remarks_new!='')
+    {	
+	alert("You have entered remark for Rejection, If you want to complete please remove the Rejection remark");
+	return(false);
+	}
+
+var memo_code = $("#txt_memo_code").val();
+var completed_by= $("#txt_completed_by").val();
+var completed_date = $("#txt_completed_date").val();
+var completed_remarks = $("#txt_completed_remarks").val();
+$.post('../controller/complete_memo.php', {memo_code:memo_code,completed_by:completed_by,completed_date:completed_date,completed_remarks:completed_remarks}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+function approve_memo(){
+    var rejected_remarks_new = $("#txt_rejected_remarks_new").val();
+	if (rejected_remarks_new!='')
+    {	
+	alert("You have entered remark for Rejection, If you want to approve please remove the Rejection remark");	
+	return(false);
+	}
+
+var memo_code = $("#txt_memo_code").val();
+var approved_by= $("#txt_approved_by").val();
+var approved_date = $("#txt_approved_date").val();
+var approved_remarks = $("#txt_approved_remarks").val();
+$.post('../controller/approve_memo.php', {memo_code:memo_code,approved_by:approved_by,approved_date:approved_date,approved_remarks:approved_remarks}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_authorize').click(function(){
+			authorize_memo();			   
+});
+
+function authorize_memo(){
+
+    var rejected_remarks_new = $("#txt_rejected_remarks_new").val();
+	if (rejected_remarks_new!='')
+    {	
+	alert("You have entered remark for Rejection, If you want to authorize please remove the Rejection remark");	
+	return(false);
+	}
+	var memo_code = $("#txt_memo_code").val();
+	var authorized_by= $("#txt_authorized_by").val();
+	var authorized_date = $("#txt_authorized_date").val();
+	var authorized_remarks = $("#txt_authorized_remarks").val();
+	$.post('../controller/authorize_memo.php', {memo_code:memo_code,authorized_by:authorized_by,authorized_date:authorized_date,authorized_remarks:authorized_remarks}, function(data){
+	
+				$('#error').text(data);
+	});
+}
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_task_done').click(function(){
+			task_done_memo();
+
+});
+
+function task_done_memo(){
+
+var memo_code = $("#txt_memo_code").val();
+var task_done_by= $("#txt_task_done_by").val();
+var task_done_date = $("#txt_task_done_date").val();
+var task_done_remarks = $("#txt_task_done_remarks").val();
+$.post('../controller/task_done_memo.php', {memo_code:memo_code,task_done_by:task_done_by,task_done_date:task_done_date,task_done_remarks:task_done_remarks}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+//end of memo
+
+
+function add_gift_deed(){
+
+       var gd_no = $("#txt_gd_no").val();
+	   var token_no = $("#cmb_token_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_the_person_giving_gift = $("#txt_name_of_the_person_giving_gift").val();
+	   var name_of_beneficiaries = $("#txt_name_of_beneficiaries").val();
+	   var age_of_person = $("#txt_age_of_person").val();
+	   var residential_address = $("#txt_residential_address").val();
+	   var reason_for_gift = $("#txt_reason_for_gift").val();
+	   var relation_with_person = $("#txt_relation_with_person").val();
+	   var status = $("#cmb_status").val();
+	  
+		  
+		 var ownership_and_possession = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_ownership_and_possession.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_ownership_and_possession[i].checked)
+     		 {
+       			 ownership_and_possession = document.frm_gift_deed.rdb_ownership_and_possession[i].value;
+     		 }
+   		}
+		
+	  // var stamp_paper = $("#txt_stamp_paper").val();
+	  
+	   var stamp_paper = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_stamp_paper.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_stamp_paper[i].checked)
+     		 {
+       			 stamp_paper = document.frm_gift_deed.rdb_stamp_paper[i].value;
+     		 }
+   		}
+		
+		
+	   var witness = $("#txt_witness").val();
+	   var witness1 = $("#txt_witness1").val();
+	   
+	    var gift_registered = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_gift_registered.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_gift_registered[i].checked)
+     		 {
+       			 gift_registered = document.frm_gift_deed.rdb_gift_registered[i].value;
+     		 }
+   		}
+	   var estimated_charges = $("#txt_estimated_charges").val();
+	  
+	   var bill_no = $("#txt_bill_no").val();
+	   var bill_date = $("#txt_bill_date").val();
+	   var amount = $("#txt_amount").val();
+	   var prepared_by = $("#txt_prepared_by").val();
+	   var work_done_by = $("#txt_work_done_by").val();	
+	   var approved_by = $("#txt_approved_by").val();	
+		
+ 
+   
+$.post('../controller/add_gift_deed.php', {gd_no:gd_no, token_no:token_no, date:date, name_of_the_person_giving_gift:name_of_the_person_giving_gift, name_of_beneficiaries:name_of_beneficiaries, age_of_person:age_of_person, residential_address:residential_address, reason_for_gift:reason_for_gift, relation_with_person:relation_with_person, ownership_and_possession:ownership_and_possession, stamp_paper:stamp_paper, witness:witness, witness1:witness1, gift_registered:gift_registered, estimated_charges:estimated_charges,bill_no:bill_no, bill_date:bill_date, amount:amount, prepared_by:prepared_by, work_done_by:work_done_by, approved_by:approved_by, status:status}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+function update_gift_deed(){
+
+       var gd_no = $("#txt_gd_no").val();
+	   var token_no = $("#cmb_token_no").val();
+	   var date = $("#txt_date").val();
+	   var name_of_the_person_giving_gift = $("#txt_name_of_the_person_giving_gift").val();
+	   var name_of_beneficiaries = $("#txt_name_of_beneficiaries").val();
+	   var age_of_person = $("#txt_age_of_person").val();
+	   var residential_address = $("#txt_residential_address").val();
+	   var reason_for_gift = $("#txt_reason_for_gift").val();
+	   var relation_with_person = $("#txt_relation_with_person").val();
+	   var status = $("#cmb_status").val();
+	  
+	  if(status == 'Complete')
+	  {
+		  document.getElementById("btn_complete_work").disabled=false;
+		  document.getElementById("btn_update_gift_deed").disabled=true;
+	  }
+	  else
+	  {
+		  document.getElementById("btn_complete_work").disabled=true;
+		  document.getElementById("btn_update_gift_deed").disabled=false;
+	  }
+		  var ownership_and_possession = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_ownership_and_possession.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_ownership_and_possession[i].checked)
+     		 {
+       			 ownership_and_possession = document.frm_gift_deed.rdb_ownership_and_possession[i].value;
+     		 }
+   		}
+		
+	   //var stamp_paper = $("#txt_stamp_paper").val();
+	    var stamp_paper = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_stamp_paper.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_stamp_paper[i].checked)
+     		 {
+       			 stamp_paper = document.frm_gift_deed.rdb_stamp_paper[i].value;
+     		 }
+   		}
+	   var witness = $("#txt_witness").val();
+	    var witness1 = $("#txt_witness1").val();
+	   
+	    var gift_registered = '';
+		 for (var i=0; i < document.frm_gift_deed.rdb_gift_registered.length; i++)
+  		 {
+   			if (document.frm_gift_deed.rdb_gift_registered[i].checked)
+     		 {
+       			 gift_registered = document.frm_gift_deed.rdb_gift_registered[i].value;
+     		 }
+   		}
+	   var estimated_charges = $("#txt_estimated_charges").val();
+	  
+	   var bill_no = $("#txt_bill_no").val();
+	   var bill_date = $("#txt_bill_date").val();
+	   var amount = $("#txt_amount").val();
+	   var prepared_by = $("#txt_prepared_by").val();
+	   var work_done_by = $("#txt_work_done_by").val();	
+	   var approved_by = $("#txt_approved_by").val();	
+		
+ 
+   
+$.post('../controller/update_gift_deed.php', {gd_no:gd_no, token_no:token_no, date:date, name_of_the_person_giving_gift:name_of_the_person_giving_gift, name_of_beneficiaries:name_of_beneficiaries, age_of_person:age_of_person, residential_address:residential_address, reason_for_gift:reason_for_gift, relation_with_person:relation_with_person, ownership_and_possession:ownership_and_possession, stamp_paper:stamp_paper, witness:witness, witness1:witness1, gift_registered:gift_registered, estimated_charges:estimated_charges,bill_no:bill_no, bill_date:bill_date, amount:amount, prepared_by:prepared_by, work_done_by:work_done_by, approved_by:approved_by, status:status}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Insert info
+function addinfo(){
+
+       var code = $("#txt_comp_code").val();
+	   var name = $("#txt_comp_name").val();
+	   var address1 = $("#txt_comp_address1").val();
+	   var address2 = $("#txt_comp_address2").val();
+	   var address3 = $("#txt_comp_address3").val();
+	   var address4 = $("#txt_comp_address4").val();
+	   var city = $("#txt_city").val();
+	   var pin_code = $("#txt_pin_code").val();
+	   var state = $("#txt_state").val();
+	   var country = $("#txt_country").val();
+	   var phone_number = $("#txt_phone_number").val();
+	   var landline = $("#txt_landline").val();
+	   var email = $("#txt_email").val();
+	   var alternate_email = $("#txt_email1").val();
+	   var person_name = $("#txt_person_name").val();
+	   var contact_no = $("#txt_contact_no").val();
+	   
+	  
+		 
+$.post('../controller/addinfo.php', {code:code,name:name, address1:address1, address2:address2, address3:address3, address4:address4, city:city, pin_code:pin_code, state:state, country:country, phone_number:phone_number, landline:landline, email:email, alternate_email:alternate_email,person_name:person_name,contact_no:contact_no}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+//Insert info
+function updateinfo(){
+
+       var code = $("#txt_comp_code").val();
+	   var name = $("#txt_comp_name").val();
+	   var address1 = $("#txt_comp_address1").val();
+	   var address2 = $("#txt_comp_address2").val();
+	   var address3 = $("#txt_comp_address3").val();
+	   var address4 = $("#txt_comp_address4").val();
+	   var city = $("#txt_city").val();
+	   var pin_code = $("#txt_pin_code").val();
+	   var state = $("#txt_state").val();
+	   var country = $("#txt_country").val();
+	   var phone_number = $("#txt_phone_number").val();
+	   var landline = $("#txt_landline").val();
+	   var email = $("#txt_email").val();
+	   var alternate_email = $("#txt_email1").val();
+	   var person_name = $("#txt_person_name").val();
+	   var contact_no = $("#txt_contact_no").val();
+	   
+	  
+		 
+$.post('../controller/updateinfo.php', {code:code,name:name, address1:address1, address2:address2, address3:address3, address4:address4, city:city, pin_code:pin_code, state:state, country:country, phone_number:phone_number, landline:landline, email:email, alternate_email:alternate_email,person_name:person_name,contact_no:contact_no}, function(data){
+				$('#error').text(data);
+});
+}
+//update role
+
+function update_user(){
+	
+       var table = document.getElementById('dataTable');
+       var rowCount = table.rows.length;
+			
+	   var user_name = new Array();
+	   var role = new Array();
+
+       for(var i=0; i<rowCount; i++) 
+	   {
+		        var row = table.rows[i];
+				
+                var txtBox1 =  row.cells[2].childNodes[0].value;
+				var cmb2 =  row.cells[3].childNodes[0].value;
+
+				  user_name.push(txtBox1);
+				  role.push(cmb2);
+				  
+
+		}
+
+$.post('../controller/update_user.php', {'user_name[]':user_name, 'role[]':role}, function(data){
+				$('#error').text(data);
+});
+}
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_reject').click(function(){
+			memo_reject();			   
+});
+
+function memo_reject(){
+var memo_code = $("#txt_memo_code").val();
+var rejected_remarks_old = $("#txt_rejected_remarks_old").val();
+var rejected_remarks_new = $("#txt_rejected_remarks_new").val();
+$.post('../controller/reject_memo.php', {memo_code:memo_code,rejected_remarks_old:rejected_remarks_old,rejected_remarks_new:rejected_remarks_new}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_seen').click(function(){
+			memo_seen();			   
+});
+
+function memo_seen(){
+var memo_code = $("#txt_memo_code").val();
+var seen_by = $("#txt_seen_by").val();
+var seen_date = $("#txt_seen_date").val();
+var seen_remarks = $("#txt_seen_remarks").val();
+$.post('../controller/seen_memo.php', {memo_code:memo_code,seen_by:seen_by,seen_date:seen_date,seen_remarks:seen_remarks}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+
+//memo cc seen code
+
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_seen_cc_1').click(function(){
+			memo_seen_cc('1');			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_seen_cc_2').click(function(){
+			memo_seen_cc('2');			   
+});
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_memo_seen_cc_3').click(function(){
+			memo_seen_cc('3');			   
+});
+
+
+function memo_seen_cc(id){
+var memo_code = $("#txt_memo_code").val();
+var seen_date = $("#txt_seen_date").val();
+var seen_remarks = $("#txt_seen_remarks").val();
+$.post('../controller/seen_memo_cc.php', {memo_code:memo_code,seen_date:seen_date,seen_remarks:seen_remarks,id:id}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+//end of memo cc seen code
+
+
+/*/generic approve authorize code 15 jan 2013
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_generic_approve').click(function(){
+			generic_approve();
+
+});
+*/
+
+function generic_approve(){
+
+var approved_name = $("#txt_generic_approved_name").val();
+var approved_date = $("#txt_generic_approved_date").val();
+var approved_remarks = $("#txt_generic_approved_remarks").val();
+var tablename = $("#txt_tablename").val();
+var primary_field = $("#txt_primary_field").val();
+var primary_key = $("#txt_primary_key").val();
+
+$.post('../controller/generic_approve.php', {approved_name:approved_name,approved_date:approved_date,approved_remarks:approved_remarks,tablename:tablename,primary_field:primary_field,primary_key:primary_key}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+/*
+var success = "Successfully done";
+//here i call display function on display button click
+$('#btn_generic_authorize').click(function(){
+			generic_authorize();
+
+});
+*/
+
+function generic_authorize(){
+	
+var authorized_name = $("#txt_generic_authorized_name").val();
+var authorized_date = $("#txt_generic_authorized_date").val();
+var authorized_remarks = $("#txt_generic_authorized_remarks").val();
+var tablename = $("#txt_tablename").val();
+var primary_field = $("#txt_primary_field").val();
+var primary_key = $("#txt_primary_key").val();
+
+$.post('../controller/generic_authorize.php', {authorized_name:authorized_name,authorized_date:authorized_date,authorized_remarks:authorized_remarks,tablename:tablename,primary_field:primary_field,primary_key:primary_key}, function(data){
+
+				$('#error').text(data);
+});
+}
+
+
+/////////////////////////////////////////////////////////////////////Timesheet////////////////////////////////
+function daily_timesheet(){
+
+       var emp_id = $("#txt_emp_id").val();
+	   var date = $("#txt_date").val();
+	   var total_time_reqd = $("#txt_total_time_reqd").val();
+	   var date = $("#txt_day").val();
+	 
+	   
+	   var client_id = $("#txt_client_name").val();
+	   var dept_id = $("#txt_dept").val();
+	   var task_id = $("#txt_task").val();
+	   var start_time = $("#txt_start_time").val();
+	   if(client_id=='select')
+	   {
+		alert("Select Client Name");
+		return false;
+	   }
+	   if(dept_id=='select')
+	   {
+		alert("Select Department");
+		return false;
+	   }
+	   
+	    if(task_id=='select')
+	   {
+		alert("Select Task");
+		return false;
+	   }
+	   var end_time = $("#txt_end_time").val();
+	   var elapsed_time = $("#txt_elapsed_time").val();
+      
+$.post('../controller/daily_timesheet.php',{emp_id:emp_id, date:date, client_id:client_id,dept_id:dept_id, task_id:task_id, start_time:start_time, end_time:end_time, elapsed_time:elapsed_time}, function(data){
+				$('#error').text(data);
+});
+}
+
+
+
+function daily_timesheet_complete(){
+ 
+       var timesheet_id = $("#txt_timesheet_id").val();
+	   var end_time = $("#txt_end_time1").val();
+	   var remark = $("#txt_remark").val();
+      
+	   
+$.post('../controller/daily_timesheet_complete.php',{timesheet_id:timesheet_id, end_time:end_time, remark:remark}, function(data){
+				$('#error1').text(data);
+});
+}
+
+
+

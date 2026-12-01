@@ -1,0 +1,31 @@
+/* 
+ * vim: noexpandtab
+ */
+img.ui-combobox-arrow {
+	position: relative;
+	vertical-align: text-bottom;
+	top: 10px;
+}
+
+* html img.ui-combobox-arrow {
+	top: -3px;
+}
+
+.ui-combobox-list {
+	border: 1px solid black;
+	z-index:1;
+}
+
+.ui-combobox-list, .ui-combobox-item {
+	display: block;
+	font-family: Arial, Helvetica, Sans-Serif;
+	font-size: 100%;
+	background-color: white;
+}
+
+.ui-combobox-list .selected {
+	background-color: #E3AB82;
+	border-top: 1px solid #E3AB82;
+	border-bottom: 1px solid #E3AB82;
+	font-weight: bold;
+}

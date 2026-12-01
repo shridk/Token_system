@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<features>
+
+            <ClientToken>
+			    <name>Client Token</name>
+		   		<location></location>
+				<link_file>dashboard.php</link_file>
+				<parent_feature>ClientToken</parent_feature>		
+				<priority>1</priority>   
+		  	 </ClientToken>
+			 
+ 			<CreateClientToken>
+			    <name>Creat Client Token</name>
+		   		<location></location>
+				<link_file>createclient.php</link_file>
+				<parent_feature>ClientToken</parent_feature>
+				<priority>2</priority>
+		   </CreateClientToken>
+
+           <UpdateClientToken>
+		    	<name>Update Client Token</name>
+		   		<location></location>
+				<link_file>updateclient_no.php</link_file>
+				<parent_feature>ClientToken</parent_feature>
+				<priority>3</priority>
+		   </UpdateClientToken>
+		   
+		   <Client>
+		   		<name>Client</name>
+		   		<location></location>
+				<link_file></link_file>
+				<parent_feature>Client</parent_feature>
+				<priority>1</priority>		   
+		   </Client>
+		   
+		   
+		   <SearchClient>
+		   		<name>Search Client</name>
+		   		<location></location>
+				<link_file>search_for_update.php</link_file>
+				<parent_feature>Client</parent_feature>
+				<priority>2</priority>
+		   </SearchClient>
+
+           <AddClient>
+		   		<name>Add Client</name>
+		   		<location></location>
+				<link_file>addcustomer.php</link_file>
+				<parent_feature>Client</parent_feature>
+				<priority>3</priority>
+		   </AddClient>
+		   
+		   <UpdateClient>
+		   		<name>Update Client</name>
+		   		<location></location>
+				<link_file>updatecustomer.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>4</priority>	   
+		   </UpdateClient>
+
+
+
+<AddSector>
+		   		<name>Add Sector</name>
+		   		<location></location>
+				<link_file>add_sector.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>5</priority>	   
+		   </AddSector>
+		   
+		    <UpdateSector>
+		   		<name>Update Sector</name>
+		   		<location></location>
+				<link_file>update_sector_no.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>6</priority>	   
+		   </UpdateSector>
+		   
+		   
+		     <AddSubSector>
+		   		<name>Add Sub Sector</name>
+		   		<location></location>
+				<link_file>add_sub_sector.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>7</priority>	   
+		   </AddSubSector>
+		   
+		   <UpdateSubSector>
+		   		<name>Update Sub Sector</name>
+		   		<location></location>
+				<link_file>sub_sector_update_select.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>8</priority>	   
+		   </UpdateSubSector>
+
+ <ClientTaskDashboard>
+		   		<name>Client Task Dashboard</name>
+		   		<location></location>
+				<link_file>client_task_dashboard.php</link_file>
+				<parent_feature>Client</parent_feature>	
+				<priority>9</priority>	   
+		   </ClientTaskDashboard>
+		   
+		    <Group>
+		   		<name>Group</name>
+		   		<location></location>
+				<link_file></link_file>
+				<parent_feature>Group</parent_feature>	
+				<priority>1</priority>	   
+		   </Group>
+
+
+           <AddGroup>
+		   		<name>Add Group</name>
+		   		<location></location>
+				<link_file>add_group.php</link_file>
+				<parent_feature>Group</parent_feature>	
+				<priority>2</priority>	   
+		   </AddGroup>
+
+           <UpdateGroup>
+		   		<name>Update Group</name>
+		   		<location></location>
+				<link_file>update_group_select.php</link_file>
+				<parent_feature>Group</parent_feature>	
+				<priority>3</priority>	   
+		   </UpdateGroup>
+		   
+		 
+		  
+		    <Department>
+	                	<name>Department</name>
+				<location></location>
+				<link_file>dept_dashboard.php</link_file>
+				<parent_feature>Department</parent_feature>
+				<priority>1</priority>		   
+ 		    </Department>
+		   		   
+		   <AddDepartment>
+		   		<name>Add Department</name>
+		   		<location></location>
+				<link_file>add_dept.php</link_file>
+				<parent_feature>Department</parent_feature>
+				<priority>2</priority>		   
+		   </AddDepartment>
+		   
+		    <UpdateDepartment>
+				<name>Update Department</name>
+		   		<location></location>
+				<link_file>update_dept_no.php</link_file>
+				<parent_feature>Department</parent_feature>
+				<priority>3</priority>		   
+		   </UpdateDepartment>
+		   
+		   <AddDepartmentTasks>
+		   		<name>Add Department Tasks</name>
+		   		<location></location>
+				<link_file>tasks_add.php</link_file>
+				<parent_feature>Department</parent_feature>
+				<priority>4</priority>		   
+		   </AddDepartmentTasks> 
+		   
+		    <Employee>
+				<name>Employee</name>
+		   		<location></location>
+				<link_file></link_file>
+				<parent_feature>Employee</parent_feature>
+				<priority>1</priority>		   
+		   </Employee>
+		   
+		    <AddEmployee>
+				<name>Add Employee</name>
+		   		<location></location>
+				<link_file>add_emp.php</link_file>
+				<parent_feature>Employee</parent_feature>	
+				<priority>2</priority>	   
+		   </AddEmployee>
+		   
+		   <UpdateEmployee>
+		   		<name>Update Employee</name>
+		   		<location></location>
+				<link_file>update_emp_no.php</link_file>
+				<parent_feature>Employee</parent_feature>	
+				<priority>3</priority>	   
+		   </UpdateEmployee> 
+		   
+		   
+		   
+		    <FileStockDashboard>
+				<name>File Stock Dashboard</name>
+		   		<location></location>
+				<link_file>file_stock_dashboard.php</link_file>
+				<parent_feature>FileStockDashboard</parent_feature>	
+				<priority>1</priority>	   
+		   </FileStockDashboard>
+		   
+		    <InwardDashboard>
+				<name>Inward Dashboard</name>
+		   		<location></location>
+				<link_file>inward_dashboard.php</link_file>
+				<parent_feature>InwardDashboard</parent_feature>
+				<priority>1</priority>		   
+		   </InwardDashboard>
+		   
+		   <AddInwardRecord>
+				<name>Add Inward Record</name>
+		   		<location></location>
+				<link_file>inward_record.php</link_file>
+				<parent_feature>InwardDashboard</parent_feature>
+				<priority>2</priority>		   
+		   </AddInwardRecord>
+		   
+		   
+		    <UpdateInwardRecord>
+				<name>Update Inward Record</name>
+		   		<location></location>
+				<link_file>update_inward_record_select.php</link_file>
+				<parent_feature>InwardDashboard</parent_feature>
+				<priority>3</priority>		   
+		   </UpdateInwardRecord>
+		   
+		    <OutwardDashboard>
+				<name>Outward Dashboard</name>
+		   		<location></location>
+				<link_file>outward_dashboard.php</link_file>
+				<parent_feature>OutwardDashboard</parent_feature>	
+				<priority>1</priority>	   
+		   </OutwardDashboard>
+		   
+		   <OutwardRecord>
+		   		<name>Outward Record</name>
+		   		<location></location>
+				<link_file>outward_record_select.php</link_file>
+				<parent_feature>OutwardDashboard</parent_feature>		
+				<priority>2</priority>   
+		   </OutwardRecord> 
+		   
+		   
+		    <UpdateOutwardRecord>
+				<name>Update Outward Record</name>
+		   		<location></location>
+				<link_file>update_outward_record_select.php</link_file>
+				<parent_feature>OutwardDashboard</parent_feature>	
+				<priority>3</priority>	   
+		   </UpdateOutwardRecord>
+		   
+		    <AddUser>
+				<name>Add User</name>
+		   		<location></location>
+				<link_file>add_user.php</link_file>
+				<parent_feature>AddUser</parent_feature>	
+				<priority>1</priority>	   
+		   </AddUser>
+		   
+		   <UpdateUser>
+				<name>Update User</name>
+		   		<location></location>
+				<link_file>update_role.php</link_file>
+				<parent_feature>AddUser</parent_feature>	
+				<priority>2</priority>	   
+		   </UpdateUser>
+		   
+		   
+		   <RoleManagement>
+			 	<name>Role Management</name>
+		   		<location></location>
+				<link_file>roles_features.php</link_file>
+				<parent_feature>Role Managememt</parent_feature>		
+				<priority>1</priority>   
+		  	</RoleManagement>
+			
+			<UpdateRoleManagement>
+			 	<name>Update Role Management </name>
+		   		<location></location>
+				<link_file>roles_features_update_select.php</link_file>
+				<parent_feature>Role Managememt</parent_feature>		
+				<priority>2</priority>   
+		  	</UpdateRoleManagement>
+			
+			 
+		   <AllDashboard>
+			 	<name>All Dashboard</name>
+		   		<location></location>
+				<link_file>select_client.php</link_file>
+				<parent_feature>All Dashboard</parent_feature>		
+				<priority>1</priority>   
+		  	</AllDashboard>
+			
+		
+			
+			
+			
+			
+			<CourierDashboard>
+			 	<name>Courier</name>
+		   		<location></location>
+				<link_file>Courier_dashboard.php</link_file>
+				<parent_feature>CourierDashboard</parent_feature>		
+				<priority>1</priority>   
+		  	</CourierDashboard>
+			
+			<CreateCourier>
+			 	<name>Create Courier</name>
+		   		<location></location>
+				<link_file>create_courier.php</link_file>
+				<parent_feature>CourierDashboard</parent_feature>		
+				<priority>2</priority>   
+		  	</CreateCourier>
+			
+			<UpdateCourier>
+			 	<name>Update Courier</name>
+		   		<location></location>
+				<link_file>courier_details_select_update.php</link_file>
+				<parent_feature>CourierDashboard</parent_feature>		
+				<priority>3</priority>   
+		  	</UpdateCourier>
+			
+			
+			<CourierCompany>
+			 	<name>Supplier Vendor</name>
+		   		<location></location>
+				<link_file>supplier_vender_dashboard.php</link_file>
+				<parent_feature>SupplierVendor</parent_feature>		
+				<priority>1</priority>   
+		  	</CourierCompany>
+			
+			<AddCourierCompany>
+			 	<name>Add Supplier/Vendor Company</name>
+		   		<location></location>
+				<link_file>add_courier_company.php</link_file>
+				<parent_feature>SupplierVendor</parent_feature>		
+				<priority>2</priority>   
+		  	</AddCourierCompany>
+			
+			<UpdateCourierCompany>
+			 	<name>Update Supplier/Vendor Company</name>
+		   		<location></location>
+				<link_file>update_courier_company_select.php</link_file>
+				<parent_feature>SupplierVendor</parent_feature>		
+				<priority>3</priority>   
+		  	</UpdateCourierCompany>
+			
+			<Memo>
+			 	<name>Memo</name>
+		   		<location></location>
+				<link_file>memo_dashboard.php</link_file>
+				<parent_feature>Memo</parent_feature>		
+				<priority>1</priority>   
+		  	</Memo>
+			
+			
+			<CreateMemo>
+			 	<name>Create Memo</name>
+		   		<location></location>
+				<link_file>create_memo.php</link_file>
+				<parent_feature>Memo</parent_feature>		
+				<priority>2</priority>   
+		  	</CreateMemo>
+			
+			
+			<UpdateMemo>
+			 	<name>Update Memo</name>
+		   		<location></location>
+				<link_file>memo_details_select_update.php</link_file>
+				<parent_feature>Memo</parent_feature>		
+				<priority>3</priority>   
+		  	</UpdateMemo>
+			
+			
+			<LoggedInUsers>
+			 	<name>Logged In Users</name>
+		   		<location></location>
+				<link_file>logged_on_users.php</link_file>
+				<parent_feature>Logged Users</parent_feature>		
+				<priority>1</priority>   
+		  	</LoggedInUsers>
+			
+			
+			<Reports>
+			 	<name>Reports</name>
+		   		<location></location>
+				<link_file>report.php</link_file>
+				<parent_feature>Reports</parent_feature>		
+				<priority>1</priority>   
+		  	</Reports>
+
+
+ 			<EmployeeReport>
+		   		<name>Employee Report</name>
+		   		<location></location>
+				<link_file>emp_report_dashboard.php</link_file>
+				<parent_feature>Reports</parent_feature>
+				<priority>2</priority>		   
+		   </EmployeeReport>	 
+		   
+		   
+		   <ClientReport>
+		   		<name>Client Report</name>
+		   		<location></location>
+				<link_file>client_report_dashboard.php</link_file>
+				<parent_feature>Reports</parent_feature>
+				<priority>3</priority>		   
+		   </ClientReport>
+		   
+		   <TaskWiseProcessDashboard>
+		   		<name>Task Wise Process Dashboard</name>
+		   		<location></location>
+				<link_file>task_completion_status_dashboard.php</link_file>
+				<parent_feature>Reports</parent_feature>
+				<priority>4</priority>		   
+		   </TaskWiseProcessDashboard>
+		   
+		   <TaskWiseClientDashboard>
+		   		<name>Task Wise Client Dashboard</name>
+		   		<location></location>
+				<link_file>task_client_dashboard.php</link_file>
+				<parent_feature>Reports</parent_feature>
+				<priority>4</priority>		   
+		   </TaskWiseClientDashboard>
+
+
+  			 <FormName>
+		   		<name>Forms Dashboard</name>
+		   		<location></location>
+				<link_file>all_forms_dashboard.php</link_file>
+				<parent_feature>FormName</parent_feature>
+				<priority>1</priority>		   
+		   </FormName>
+
+
+ <Timesheet>
+			    <name>Timesheet</name>
+		   		<location></location>
+				<link_file>timesheet_dashboard.php</link_file>
+				<parent_feature>Timesheet</parent_feature>		
+				<priority>1</priority>   
+		  	 </Timesheet>
+			 
+ 			<TimesheetEntry>
+			    <name>Timesheet Entry</name>
+		   		<location></location>
+				<link_file>daily_timesheet_entry.php</link_file>
+				<parent_feature>Timesheet</parent_feature>
+				<priority>2</priority>
+		   </TimesheetEntry>
+
+           <ApprovalTimesheet>
+		    	<name>Timesheet Approval</name>
+		   		<location></location>
+				<link_file>daily_timesheet_approve.php</link_file>
+				<parent_feature>Timesheet</parent_feature>
+				<priority>3</priority>
+		   </ApprovalTimesheet>
+           
+           <SelfTimesheet>
+		    	<name>Self Timesheets</name>
+		   		<location></location>
+				<link_file>self_timesheet.php</link_file>
+				<parent_feature>Timesheet</parent_feature>
+				<priority>4</priority>
+		   </SelfTimesheet>
+			 
+<CreateCourierInward>
+			    <name>Courier Inward</name>
+		   		<location></location>
+				<link_file>courier_inward_dashboard.php</link_file>
+				<parent_feature>CreateCourierInward</parent_feature>
+				<priority>1</priority>
+		   </CreateCourierInward>
+
+           <AddCreateCourierInward>
+		    	<name>Add Courier Inward</name>
+		   		<location></location>
+				<link_file>createcourierinward.php</link_file>
+				<parent_feature>CreateCourierInward</parent_feature>
+				<priority>2</priority>
+		   </AddCreateCourierInward>
+		   
+		   <UpdateCreateCourierInward>
+		   		<name>Update Courier Inward</name>
+		   		<location></location>
+				<link_file>courier_inward_select_update.php</link_file>
+				<parent_feature>CreateCourierInward</parent_feature>
+				<priority>3</priority>		   
+		   </UpdateCreateCourierInward>	
+
+<Schedular>
+			    <name>Schedular</name>
+		   		<location></location>
+				<link_file>schedule_dashboard.php</link_file>
+				<parent_feature>Schedular</parent_feature>		
+				<priority>1</priority>   
+		  	 </Schedular>
+			 
+ 			<AddSchedule>
+			    <name>Add Schedule</name>
+		   		<location></location>
+				<link_file>schedular_master.php</link_file>
+				<parent_feature>Schedular</parent_feature>
+				<priority>2</priority>
+		   </AddSchedule>
+
+ 			<UpdateSchedule>
+			    <name>Update Schedule</name>
+		   		<location></location>
+				<link_file>schedule_master_select_update.php</link_file>
+				<parent_feature>Schedular</parent_feature>
+				<priority>3</priority>
+		   </UpdateSchedule>
+		   
+		   <UpdateSchedule>
+			    <name>Assign Tasks</name>
+		   		<location></location>
+				<link_file>assign_schedule_select.php</link_file>
+				<parent_feature>Schedular</parent_feature>
+				<priority>4</priority>
+		   </UpdateSchedule>	
+		   
+		   <ClientTask>
+			    <name>Client Tasks</name>
+		   		<location></location>
+				<link_file>task_client_dashboard_for_scheduler.php</link_file>
+				<parent_feature>Schedular</parent_feature>
+				<priority>5</priority>
+		   </ClientTask>
+		   
+		   <Task>
+			    <name>Task</name>
+		   		<location></location>
+				<link_file>task_dashboard.php</link_file>
+				<parent_feature>Task</parent_feature>		
+				<priority>1</priority>   
+		  	 </Task>		
+			 
+			 <AddTask>
+			    <name>Add Task</name>
+		   		<location></location>
+				<link_file>task_master.php</link_file>
+				<parent_feature>Task</parent_feature>
+				<priority>2</priority>
+		   </AddTask> 
+		   
+		   <UpdateTask>
+			    <name>Update Task</name>
+		   		<location></location>
+				<link_file>select_update_task_master.php</link_file>
+				<parent_feature>Task</parent_feature>
+				<priority>3</priority>
+		   </UpdateTask> 
+		   
+		   <ConfigrationTask>
+			    <name>Configration</name>
+		   		<location></location>
+				<link_file>task_link.php</link_file>
+				<parent_feature>Task</parent_feature>
+				<priority>4</priority>
+		   </ConfigrationTask> 
+		   
+		   
+		   <Notice>
+			    <name>Notice</name>
+		   		<location></location>
+				<link_file>notice_dashboard.php</link_file>
+				<parent_feature>Notice</parent_feature>		
+				<priority>1</priority>   
+		  	 </Notice>
+			 
+ 			<AddNotice>
+			    <name>Add Notice</name>
+		   		<location></location>
+				<link_file>add_notice.php</link_file>
+				<parent_feature>Notice</parent_feature>
+				<priority>2</priority>
+		   </AddNotice>
+
+ 			<UpdateNotice>
+			    <name>Update Notice</name>
+		   		<location></location>
+				<link_file>notice_update_select.php</link_file>
+				<parent_feature>Notice</parent_feature>
+				<priority>3</priority>
+		   </UpdateNotice>
+ 			<SeenNotice>
+			    <name>Notice Seen Dashboard</name>
+		   		<location></location>
+				<link_file>notice_dashboard_who_have_seen.php</link_file>
+				<parent_feature>Notice</parent_feature>
+				<priority>4</priority>
+		   </SeenNotice>
+
+		<ReceiptpaymentDashboard>
+			    <name>Receipt and Payment Dashboard</name>
+		   		<location></location>
+				<link_file>receipt_and_payment_dashboard.php</link_file>
+				<parent_feature>Receipt and Payment Dashboard</parent_feature>		
+				<priority>1</priority>   
+		  	 </ReceiptpaymentDashboard>
+
+ 			<DailyRecoveryRegister>
+			    <name>Daily Working Register</name>
+		   		<location></location>
+				<link_file>daily_recovery_register_dashboard.php</link_file>
+				<parent_feature>DailyWorkingRegister</parent_feature>		
+				<priority>1</priority>   
+		  	 </DailyRecoveryRegister>
+			 
+			  <AddDailyRecoveryRegister>
+			    <name>Add Daily Working Register</name>
+		   		<location></location>
+				<link_file>add_daily_recovery_register.php</link_file>
+				<parent_feature>DailyWorkingRegister</parent_feature>		
+				<priority>2</priority>   
+		  	 </AddDailyRecoveryRegister>
+			 
+			 <UpdateDailyRecoveryRegister>
+			    <name>Update Daily Working Register</name>
+		   		<location></location>
+				<link_file>update_daily_recovery_register_select.php</link_file>
+				<parent_feature>DailyWorkingRegister</parent_feature>		
+				<priority>3</priority>   
+		  	 </UpdateDailyRecoveryRegister>
+
+
+ 
+			 <PettyCash>
+			    <name>Petty Cash</name>
+		   		<location></location>
+				<link_file>petty_cash_daily_dashoboard.php</link_file>
+				<parent_feature>PettyCash</parent_feature>		
+				<priority>1</priority>   
+		  	 </PettyCash>
+			 
+			  <AddPettyCash>
+			    <name>Add Petty Cash</name>
+		   		<location></location>
+				<link_file>add_petty_cash_cum_daily_recovery_register.php</link_file>
+				<parent_feature>PettyCash</parent_feature>		
+				<priority>2</priority>   
+		  	 </AddPettyCash>
+			 
+			 <UpdatePettyCash>
+			    <name>Update Petty Cash</name>
+		   		<location></location>
+				<link_file>update_petty_cash_cum_daily_recovery_register_select.php</link_file>
+				<parent_feature>PettyCash</parent_feature>		
+				<priority>3</priority>   
+		  	 </UpdatePettyCash>
+			 
+			  <PopupLog>
+				<name>Pop-up Log</name>
+				<location></location>
+				<link_file>display_pop_up_log.php</link_file>
+				<parent_feature>PopupLog</parent_feature>		
+				<priority>1</priority>   
+			 </PopupLog>
+			 
+			 <DayBook>
+			    <name>Day Book</name>
+		   		<location></location>
+				<link_file>daybook_report_dashboard.php</link_file>
+				<parent_feature>DayBook</parent_feature>		
+				<priority>1</priority>   
+		  	 </DayBook>
+
+			  <DayBookTasks>
+			    <name>Day Book For Tasks</name>
+		   		<location></location>
+				<link_file>daybook_report_dashboard_for_tasks.php</link_file>
+				<parent_feature>DayBook</parent_feature>		
+				<priority>2</priority>   
+		  	 </DayBookTasks>
+			 
+			  <ClientDocuments>
+			    <name>Client Documents</name>
+		   		<location></location>
+				<link_file>client_document_dashboard.php</link_file>
+				<parent_feature>ClientDocuments</parent_feature>		
+				<priority>1</priority>   
+		  	 </ClientDocuments>
+
+			  <Split>
+			    <name>Split</name>
+		   		<location></location>
+				<link_file>split_database.php</link_file>
+				<parent_feature>Split</parent_feature>		
+				<priority>1</priority>   
+		  	 </Split>
+
+
+		   
+</features>

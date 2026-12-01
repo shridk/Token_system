@@ -1,0 +1,216 @@
+
+<?php include("../model/Model_forms.php"); ?>
+
+<?php
+//$cmb_er_no = $_POST['cmb_er_no'];
+$sq = mysql_query("select * from excise_registration where er_no='$_POST[txt_er_no_for_report]'");
+while($row = mysql_fetch_assoc($sq))
+{
+$code = $row['er_no'];
+$client_code = $row['cust_code'];
+$financial_year  = $row['year'];
+
+?>
+<?php
+function dateconvert($regis_date) {
+list($day, $month, $year) = preg_split('[-]', $regis_date);//split('[-]', $regis_date);
+$regis_date = "$year-$month-$day";
+$date='';
+if($regis_date=='00-00-0000')
+{
+ $date;
+}
+else{
+return $regis_date;
+}
+}
+?><title>Excise Registration</title>
+
+<form name="frm_excise_registration" action="#" method="post" id="frm_excise_registration">
+<input type="text" name="txt_er_no_for_report" id="txt_er_no_for_report" size="10" value="<?php echo $row['er_no']; ?>" style="display:none"/>
+
+<table align="center" border="1" width="750">
+<tr><td colspan="2"><h2><center>EXCISE REGISTRATION</center></h2></td></tr>
+<tr><td colspan="2" align="center"><label><b>ER No.<font color="#FF0000">*</font></b></label><input type="text" name="txt_er_no" id="txt_er_no" size="10"  onkeyup="validatetxtbox(this.id);"  maxlength ="20" value="<?php echo $row['er_no'] ?>" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<b>Date <font color="#FF0000">*</font></b></label><input type="text" name="txt_date" id="txt_date" size="10"  value="<?php echo date('d-m-Y'); ?>" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<b>Token No.<font color="#FF0000">*</font></b>
+<select name="cmb_token_no" id="cmb_token_no" style="width:100px" >
+  <option value="<?php echo $row['token_no']; ?>" selected="selected"><?php echo $row['token_no']; ?></option>
+	<?php	
+	if ($_POST['txt_origin'] == 'client_token')
+    { echo "<option value='$_POST[token_no]' selected='selected'>$_POST[token_no]</option>";}
+	else if ($_POST['txt_origin'] == 'direct_update_forms')
+	{
+	echo "<option value = '$row[token_no]' selected = 'selected'>$row[token_no]</option>";
+	$sql4 = mysql_query("select * from client_token_tasks where task_id='14'");
+	/*while($r4 = mysql_fetch_assoc($sql4))
+	{
+	  echo "<option value='$r4[token_no]'> $r4[token_no] </option>";
+	}*/
+	}
+	else
+	{echo "<option value = '$row[token_no]' selected = 'selected'>$row[token_no]</option>";}
+	?>
+	</select>
+	
+</td>
+</tr>
+<tr style="display:none"><td> <b>Previous Token And Date</b></td><td>
+
+<table width="100%"><tr><th>Token Number</th><th>Date</th></tr>
+<?php
+$sq_form_token = mysql_query("select * from forms_token where form_id='$row[er_no]'");
+
+
+	while($r_form_token = mysql_fetch_assoc($sq_form_token))
+	{
+	  $sq_date = mysql_query("select date from client_info where token_no='$r_form_token[token_no]'");
+	  while($r_form_token_date = mysql_fetch_assoc($sq_date))
+	  {
+	  echo "<tr><td>".$r_form_token['token_no'];
+	  echo "</td><td>".$r_form_token_date['date'];
+	  echo "</td></tr>";
+	  }
+	}
+?>
+</table></td></tr>
+
+<tr><td><label><b>Name Of The Firm<font color="#FF0000">*</font></b></label></td><td><input type="text" name="txt_name_of_the_firm" id = "txt_name_of_the_firm" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50" value="<?php echo $row['name_of_the_firm'] ?>"></td></tr>
+<tr><td width="380"><b>Finacial Year</b></td><td><input type="text" name="txt_finacial_year" id="txt_finacial_year" size="20" value="<?php echo $row['year']; ?>" /></td></tr>
+<tr><td><label><b>Constitution</b></label></td><td><input type="radio" name="rd_constitution" id ="rd_constitution" value="Proprietary"  <?php if($row['constitution']=='Proprietary'){ ?> checked="checked" <?php } ?>/><b>Proprietary</b><input type="radio" name="rd_constitution" id ="rd_constitution" value="Partnership"  <?php if($row['constitution']=='Partnership'){ ?> checked="checked" <?php } ?>/><b>Partnership</b><input type="radio" name="rd_constitution" id ="rd_constitution" value="Private Limited"  <?php if($row['constitution']=='Private Limited'){ ?> checked="checked" <?php } ?>/><b>Private Limited</b></td></tr>
+
+<tr><td><label><b>Name Of Authorized Signatory</b></label></td><td><input type="text" name="txt_name_of_authorized_signatory" id = "txt_name_of_authorized_signatory" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50"  value="<?php echo $row['name_of_authorized_signatory'] ?>" /></td></tr>
+<tr><td rowspan="4"><label><b>Address Of Business Place <font color="#FF0000">*</font></b></label></td><td><input type="text" name="txt_address_of_business_place1" id="txt_address_of_business_place1" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="200" value="<?php echo $row['address_of_business_place1'] ?>"></td></tr>
+<tr><td><input type="text" name = "txt_address_of_business_place2" id = "txt_address_of_business_place2" size = "50" value="<?php echo $row['address_of_business_place2'] ?>"/></td></tr>
+<tr><td><input type="text" name = "txt_address_of_business_place3" id = "txt_address_of_business_place3" size = "50" value="<?php echo $row['address_of_business_place3'] ?>"/></td></tr>
+<tr><td><input type="text" name = "txt_address_of_business_place4" id = "txt_address_of_business_place4" size = "50" value="<?php echo $row['address_of_business_place4'] ?>" /></td></tr>
+
+<tr><td><label><b>City</b></label></td><td><input type="text" name="txt_city" id="txt_city" size="20" onkeyup="validatetxtbox(this.id);"  maxlength ="30" value="<?php echo $row['city'] ?>"></td></tr>
+
+<tr><td><label><b>State</b></label></td><td><input type="text" name="txt_state" id="txt_state" size="20" onkeyup="validatetxtbox(this.id);"  maxlength ="30" value="<?php echo $row['state'] ?>"></td></tr>
+
+<tr><td><label><b>Pin Code</b></label></td><td><input type="text" name="txt_pin_code" id="txt_pin_code" size="20" onkeyup="validatetxtbox(this.id);"  maxlength ="30" value="<?php echo $row['pin_code'] ?>"></td></tr>
+
+<tr><td><b>PAN Number</b></td><td><input type="text" name="txt_pan_no" id="txt_pan_no"  value="<?php echo $row['pan_number'] ?>"  /></td></tr>
+
+
+<tr><td align="center" colspan="2"><b>Proof Of Business Place</b></td></tr>
+<tr><td><b>If Owned</b></td><td><input type="checkbox" name="electricity_bill_owned_b" id="electricity_bill_owned_b" value="yes"  <?php if($row['electricity_bill_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Electricity Bill <br /><input type="checkbox" name="muncipal_tax_reciept_owned_b" id="muncipal_tax_reciept_owned_b" value="yes"  <?php if($row['muncipal_tax_reciept_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/> Municipal Tax Receipt <br /><input type="checkbox" name="passport_owned_b" id="passport_owned_b" value="yes"  <?php if($row['passport_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Passport 
+<br /><input type="checkbox" name="driving_license_owned_b" id="driving_license_owned_b" value="yes"  <?php if($row['driving_license_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Driving License<br /><input type="checkbox" name="election_card_owned_b" id="election_card_owned_b" value="yes"  <?php if($row['election_card_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Election Card<br /><input type="checkbox" name="other_owned_b" id="other_owned_b" value="yes"  onchange="display_other_text(this.id)" <?php if($row['other_owned_b']=='yes')  
+{ ?> checked="checked" <?php } ?> />Other <input type="text" name="txt_other_owned_b" id="txt_other_owned_b" size="20" value="<?php echo $row['txt_other_owned_b'] ?>"/></td></tr>
+
+<tr><td><b>If Rented</b></td><td><input type="checkbox" name="electricity_bill_rented_b" id="electricity_bill_rented_b" value="yes"  <?php if($row['electricity_bill_rented_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Electricity Bill <br /><input type="checkbox" name="muncipal_tax_reciept_rented_b" id="muncipal_tax_reciept_rented_b" value="yes"  <?php if($row['muncipal_tax_reciept_rented_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/> 
+Municipal Tax Receipt<br /><input type="checkbox" name="certificate_rented_b" id="certificate_rented_b" value="yes"  <?php if($row['certificate_rented_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Leave and License Agreement Owners No<br /> Objection Certification(Registered Or Notarized)<br /><input type="checkbox" name="other_rented_b" id="other_rented_b" value="yes"  onchange="display_other_text(this.id)" <?php if($row['other_rented_b']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Other <input type="text" name="txt_other_rented_b" id="txt_other_rented_b" size="20"  value="<?php echo $row['txt_other_rented_b'] ?>"/></td></tr>
+
+
+<tr><td align="center" colspan="2"><b>Proof Of Residential Address Of Proprietor/All Partners/All Directors</b></td></tr>
+<tr><td><b>If Owned</b></td><td><input type="checkbox" name="electricity_bill_owned_r" id="electricity_bill_owned_r" value="yes"  <?php if($row['electricity_bill_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Electricity Bill <br /><input type="checkbox" name="muncipal_tax_reciept_owned_r" id="muncipal_tax_reciept_owned_r" value="yes"  <?php if($row['muncipal_tax_reciept_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/> Municipal Tax Receipt <br /><input type="checkbox" name="passport_owned_r" id="passport_owned_r" value="yes"  <?php if($row['passport_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Passport 
+<br /><input type="checkbox" name="driving_license_owned_r" id="driving_license_owned_r" value="yes"  <?php if($row['driving_license_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Driving License<br /><input type="checkbox" name="election_card_owned_r" id="election_card_owned_r" value="yes"  <?php if($row['election_card_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Election Card<br /><input type="checkbox" name="other_owned_r" id="other_owned_r" value="yes"  onchange="display_other_text(this.id)" <?php if($row['other_owned_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Other <input type="text" name="txt_other_owned_r" id="txt_other_owned_r" size="20"  value="<?php echo $row['txt_other_owned_r'] ?>"/></td></tr>
+
+<tr><td><b>If Rented</b></td><td><input type="checkbox" name="electricity_bill_rented_r" id="electricity_bill_rented_r" value="yes"  <?php if($row['electricity_bill_rented_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Electricity Bill <br /><input type="checkbox" name="muncipal_tax_reciept_rented_r" id="muncipal_tax_reciept_rented_r" value="yes"  <?php if($row['muncipal_tax_reciept_rented_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/> 
+Municipal Tax Receipt<br /><input type="checkbox" name="certificate_rented_r" id="certificate_rented_r" value="yes"  <?php if($row['certificate_rented_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Leave and License Agreement Owners No <br />Objection Certification(Registered Or Notarized)<br /><input type="checkbox" name="other_rented_r" id="other_rented_r" value="yes"  onchange="display_other_text(this.id)"  <?php if($row['other_rented_r']=='yes')  
+{ ?> checked="checked" <?php } ?>/>Other <input type="text" name="txt_other_rented_r" id="txt_other_rented_r" size="20" value="<?php echo $row['txt_other_rented_r'] ?>" /></td></tr>
+
+<tr><td><label><b>Date Of Commencement of Business</b></label></td><td><input type="text" name="txt_date_of_commencement" id="txt_date_of_commencement" size="10" value="<?php echo dateconvert($row['date_of_commencement']) ?>" /></td></tr>
+<tr><td><label><b>Estimated Charges</b><br />(Including Out Of Pocket Expense And Govt. Fees)</label></td><td><input type="text" name="txt_estimated_charges" id="txt_estimated_charges" size="50" value="<?php echo $row['estimated_charges'] ?>"></td></tr>
+
+<tr><td><label><b>Shop Act License</b></label></td><td><input type="radio" name="rd_shop_act_license" id ="rd_shop_act_license" value="Received" <?php if($row['shop_act_license']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_shop_act_license" id ="rd_shop_act_license" value="Not Received" <?php if($row['shop_act_license']=='Not Received')  { ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+<tr><td><label><b>Grampanchayat No Objection Certificate</b></label></td><td><input type="radio" name="rd_grampanchayat_noc" id ="rd_grampanchayat_noc" value="Received" <?php if($row['grampanchayat_noc']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_grampanchayat_noc" id ="rd_grampanchayat_noc" value="Not Received" <?php if($row['grampanchayat_noc']=='Not Received'){ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>P A N of (Proprietor/Partnership <br />/Private Limited Company & Partners/Directors)</b></label></td><td><input type="text" name="txt_pan" id ="txt_pan" size="50"  value="<?php echo $row['pan'] ?>"/></td></tr>
+
+
+<tr><td><label><b>PAN Of Premises To Be Registered</b></label></td><td><input type="radio" name="rd_pan_of_premisis" id ="rd_pan_of_premisis" value="Yes"  <?php if($row['pan_of_premisis']=='Yes'){ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_pan_of_premisis" id ="rd_pan_of_premisis" value="No"  <?php if($row['pan_of_premisis']=='No'){ ?> checked="checked" <?php } ?>/><b>No</b></td></tr>
+
+<tr><td><label><b>Vat Registration</b></label></td><td><input type="radio" name="rd_vat_registration" id ="rd_vat_registration" value="yes" onclick="display_text(this.id)" <?php if($row['vat_registration']=='yes'){ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_vat_registration" id ="rd_vat_registration" value="no" onclick="display_text(this.id)" <?php if($row['vat_registration']=='no'){ ?> checked="checked" <?php } ?>/><b>No</b> <input type="text" name="txt_vat_registration" id="txt_vat_registration" size="20"  value="<?php echo $row['txt_vat_registration'] ?>"/></td></tr>
+
+<tr><td><label><b>IEC Registration</b></label></td><td><input type="radio" name="rd_iec_registration" id ="rd_iec_registration" value="yes" onclick="display_text(this.id)" <?php if($row['iec_registration']=='yes'){ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_iec_registration" id ="rd_iec_registration" value="no" onclick="display_text(this.id)" <?php if($row['iec_registration']=='no'){ ?> checked="checked" <?php } ?>/><b>No</b> <input type="text" name="txt_iec_registration" id="txt_iec_registration" size="20"  value="<?php echo $row['txt_iec_registration'] ?>" /></td></tr>
+
+
+<tr><td colspan="2" align="center"><b>Cancelled Cheque of Current Account</b></td></tr>
+<tr><td><label><b>Name Of Bank</b></label></td><td><input type="text" name="txt_name_of_bank" id="txt_name_of_bank" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50" value="<?php echo $row['name_of_bank'] ?>"></td></tr>
+<tr><td><label><b>Branch</b></label></td><td><input type="text" name="txt_branch" id="txt_branch" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50" value="<?php echo $row['branch'] ?>"></td></tr>
+<tr><td><label><b>Account Number</b></label></td><td><input type="text" name="txt_account_number" id="txt_account_number" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50" value="<?php echo $row['name_of_bank'] ?>"></td></tr>
+<tr><td><label><b>MICR code</b></label></td><td><input type="text" name="txt_micr_code" id="txt_micr_code" size="50" onkeyup="validatetxtbox(this.id);"  maxlength ="50" value="<?php echo $row['micr_code'] ?>"></td></tr>
+
+<tr><td><label><b>Type Of Registration</b></label></td><td><input type="radio" name="rd_type_of_registration" id ="rd_type_of_registration" value="Voluntary"   <?php if($row['type_of_registration']=='Voluntary'){ ?> checked="checked" <?php } ?>/><b>Voluntary</b><input type="radio" name="rd_type_of_registration" id ="rd_type_of_registration" value="Exceeding Turnover Limit"  <?php if($row['type_of_registration']=='Exceeding Turnover Limit'){ ?> checked="checked" <?php } ?>/><b>Exceeding Turnover Limit</b> </td></tr>
+<tr><td><label><b>Request Letter On Letterhead</b></label></td><td><input type="radio" name="rd_request_letter" id ="rd_request_letter" value="Received" <?php if($row['request_letter']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_request_letter" id ="rd_request_letter" value="Not Received" <?php if($row['request_letter']=='Not Received'){ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+
+<tr><td><label><b>Two Pasport Size Color Photos</b></label></td><td><input type="radio" name="rd_photo" id ="rd_photo" value="Received" <?php if($row['photo']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_photo" id ="rd_photo" value="Not Received" <?php if($row['photo']=='Not Received'){ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>If Partnership Firm : Partnership Deed</b></label></td><td><input type="radio" name="rd_partnership_deed" id ="rd_partnership_deed" value="Received"   <?php if($row['partnership_deed']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_partnership_deed" id ="rd_partnership_deed" value="Not Received" <?php if($row['partnership_deed']=='Not Received'){ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+<tr><td><label><b>If Private Limited Company :<br /> Memorandum and Articles of Association</b></label></td><td><input type="radio" name="rd_memorandum_and_articles_of_association" id ="rd_memorandum_and_articles_of_association" value="Received" <?php if($row['memorandum_and_articles_of_association']=='Received'){ ?> checked="checked" <?php } ?>/><b>Received</b><input type="radio" name="rd_memorandum_and_articles_of_association" id ="rd_memorandum_and_articles_of_association" value="Not Received" <?php if($row['memorandum_and_articles_of_association']=='Not Received'){ ?> checked="checked" <?php } ?>/><b>Not Received</b></td></tr>
+
+<tr><td><label><b>Profession Tax Number of (Proprietor/Partnership <br />/Private Limited Company & Partners/Directors)</b></label></td><td><input type="radio" name="rd_profession_tax_no" id ="rd_profession_tax_no" value="yes" onclick="display_text(this.id)" <?php if($row['profession_tax_no']=='yes'){ ?> checked="checked" <?php } ?>/><b>Yes</b><input type="radio" name="rd_profession_tax_no" id ="rd_profession_tax_no" value="no" onclick="display_text(this.id)" <?php if($row['profession_tax_no']=='no'){ ?> checked="checked" <?php } ?>/><b>No</b> <input type="text" name="txt_profession_tax_no_text" id="txt_profession_tax_no_text" size="20" value="<?php echo $row['profession_tax_no_text'] ?>"/></td></tr>
+
+<tr style="display:none"><td><label><b>Prepared By</b></label></td>
+<td><select name="txt_prepared_by" id="txt_prepared_by">
+<option value=''>Select</option>
+<?php
+$sq42 ="select emp_name from emp where emp_no='$row[prepared_by]'";
+$result2=mysql_query($sq42);
+$row42=mysql_fetch_array($result2);
+echo "<option value = '$row[prepared_by]' selected = 'selected'>$row42[emp_name]</option>";
+$sq41 = "select * from emp";
+$result1 = mysql_query($sq41);
+while($row1 = mysql_fetch_array($result1)) 
+{
+echo "<option value='$row1[emp_no]'>$row1[emp_name]</option>";
+}
+?>
+</select></td></tr>
+
+
+<tr style="display:none"><td><label><b>Work Done By</b></label></td>
+<td><select name="txt_work_done_by" id="txt_work_done_by">
+<option value=''>Select</option>
+<?php
+$sq42 ="select emp_name from emp where emp_no='$row[work_done_by]'";
+$result2=mysql_query($sq42);
+$row42=mysql_fetch_array($result2);
+echo "<option value = '$row[work_done_by]' selected = 'selected'>$row42[emp_name]</option>";
+
+$sq4 = "select * from emp";
+$result = mysql_query($sq4);
+while($row = mysql_fetch_array($result)) 
+{
+echo "<option value='$row[emp_no]'>$row[emp_name]</option>";
+}
+
+?>
+</select></td></tr>
+
+<!--<tr><td colspan="2">
+<center><input type="button" name="btn_excise_registration" id="btn_excise_registration" value="Update" onclick="update_excise_registration()" /></center>
+</td></tr> -->
+
+
+
+
+</table>
+<?php
+
+}
+
+?>

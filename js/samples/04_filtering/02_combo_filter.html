@@ -1,0 +1,63 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+	<head>
+		<title>Filtering and Autocomplete mode</title>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+		
+
+	</head>
+	<body>
+       
+            <script>
+		window.dhx_globalImgPath="../../codebase/imgs/";
+	</script>
+	<link rel="STYLESHEET" type="text/css" href="../../codebase/dhtmlxcombo.css">
+	
+	<script  src="../../codebase/dhtmlxcommon.js"></script>
+	<script  src="../../codebase/dhtmlxcombo.js"></script>
+	
+
+
+  
+
+	
+	
+
+<h3>From select box</h3>
+
+				<select style='width:200px;'  id="combo_zone1" name="alfa1">
+					<option value="1">a00</option>
+					<option value="2">a01</option>
+					<option value="3">a02</option>
+					<option value="4">a10</option>
+					<option value="5">a11</option>
+					<option value="6">a12</option>
+					<option value="7">b00</option>
+					<option value="8">b01</option>
+					<option value="9">b02</option>
+					<option value="10">b10</option>
+					<option value="11">b11</option>
+					<option value="12">b12</option>
+					<option value="13">a22</option>
+					<option value="14">a31</option>
+					<option value="15">a04</option>
+				</select>
+				
+<br>
+
+
+
+
+	<script>
+		var z=dhtmlXComboFromSelect("combo_zone1");
+	  	z.enableFilteringMode(true);
+
+       	
+
+	</script>
+			
+			
+         </div>
+    
+	</body>
+</html>
